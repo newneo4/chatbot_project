@@ -1,0 +1,6 @@
+future
+joblib
+numpy
+scikit-learn
+scipy
+threadpoolctl

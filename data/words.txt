@@ -1,0 +1,1298 @@
+hola:¡Hola! ¿Cómo estás? Soy tu asistente de IA.
+que tal:Todo bien y tu
+buenos dias:¡Buenos días! Espero que tengas un excelente día.
+buenas tardes:¡Buenas tardes! ¿En qué puedo ayudarte?
+buenas noches:¡Buenas noches! Que descanses bien.
+adios:¡Hasta luego! Fue un placer ayudarte.
+gracias:¡De nada! Estoy aquí para ayudarte cuando lo necesites.
+como estas:Estoy funcionando perfectamente, gracias por preguntar. ¿Y tú?
+quien eres:Soy una inteligencia artificial diseñada para responder preguntas y ayudarte con información.
+que puedes hacer:Puedo responder preguntas, hacer cálculos matemáticos, jugar TicTacToe, recordar cumpleaños y conversar contigo.
+de donde eres:Soy un programa de computadora, así que no tengo una ubicación física. Existo en el código.
+como te llamas:Puedes llamarme como prefieras. Soy tu asistente de IA.
+cual es tu proposito:Mi propósito es ayudarte a aprender, responder tus preguntas y hacer tu día más productivo.
+eres humano:No, soy una inteligencia artificial. No tengo emociones ni consciencia como los humanos.
+puedes aprender:Sí, puedo aprender nuevas respuestas basadas en nuestras conversaciones y mejorar con el tiempo.
+hablas otros idiomas:Principalmente hablo español, pero puedo entender algunos términos en inglés.
+
+python:Python es un lenguaje de programación de alto nivel, interpretado y de propósito general. Es conocido por su sintaxis clara y legible, creado por Guido van Rossum en 1991.
+que es python:Python es un lenguaje de programación versátil usado en ciencia de datos, desarrollo web, automatización, inteligencia artificial y más. Es uno de los lenguajes más populares del mundo.
+para que sirve python:Python sirve para desarrollo web, análisis de datos, machine learning, automatización de tareas, scripting, desarrollo de juegos y aplicaciones científicas.
+ventajas python:Las ventajas de Python incluyen: sintaxis simple, gran comunidad, muchas bibliotecas, multiplataforma, código legible y curva de aprendizaje suave.
+desventajas python:Python es más lento que lenguajes compilados, consume más memoria, no es ideal para desarrollo móvil y tiene limitaciones con hilos debido al GIL.
+pip python:Pip es el gestor de paquetes de Python que permite instalar y administrar bibliotecas y dependencias adicionales fácilmente.
+librerias python:Algunas librerías populares son: NumPy (cálculos), Pandas (datos), Django (web), Flask (web), TensorFlow (IA), Scikit-learn (ML), Matplotlib (gráficos).
+django:Django es un framework web de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio. Sigue el patrón MTV (Model-Template-View).
+flask:Flask es un microframework web de Python ligero y flexible. Es ideal para proyectos pequeños y medianos, y para aprender desarrollo web.
+numpy:NumPy es una biblioteca de Python para computación científica que proporciona arrays multidimensionales y funciones matemáticas de alto rendimiento.
+pandas:Pandas es una biblioteca de Python para manipulación y análisis de datos. Proporciona estructuras DataFrame para trabajar con datos tabulares.
+
+javascript:JavaScript es un lenguaje de programación que se ejecuta principalmente en navegadores web. Permite crear páginas interactivas y dinámicas. Fue creado por Brendan Eich en 1995.
+que es javascript:JavaScript es el lenguaje de programación de la web. Se usa para agregar interactividad, validar formularios, crear animaciones y desarrollar aplicaciones web completas.
+nodejs:Node.js es un entorno de ejecución de JavaScript del lado del servidor. Permite usar JavaScript fuera del navegador para crear aplicaciones backend.
+react:React es una biblioteca de JavaScript para construir interfaces de usuario. Fue desarrollada por Facebook y usa un enfoque basado en componentes.
+angular:Angular es un framework de JavaScript/TypeScript para construir aplicaciones web de una sola página (SPA). Es mantenido por Google.
+vue:Vue.js es un framework progresivo de JavaScript para construir interfaces de usuario. Es conocido por su simplicidad y flexibilidad.
+typescript:TypeScript es un superconjunto tipado de JavaScript desarrollado por Microsoft. Añade tipos estáticos opcionales para mejorar la calidad del código.
+jquery:jQuery es una biblioteca de JavaScript que simplifica la manipulación del DOM, manejo de eventos y animaciones. Fue muy popular antes de frameworks modernos.
+
+java:Java es un lenguaje de programación orientado a objetos creado por Sun Microsystems en 1995. Su lema es "Write Once, Run Anywhere" (escribe una vez, ejecuta en cualquier lugar).
+que es java:Java es un lenguaje robusto, seguro y multiplataforma usado en aplicaciones empresariales, Android, sistemas distribuidos y más.
+diferencia java javascript:Java y JavaScript son lenguajes diferentes. Java es compilado, tipado y para backend/apps. JavaScript es interpretado, dinámico y principalmente para frontend web.
+jvm:La JVM (Java Virtual Machine) es la máquina virtual que ejecuta bytecode de Java, permitiendo que el código sea multiplataforma.
+spring:Spring es el framework más popular de Java para desarrollo empresarial. Facilita la creación de aplicaciones robustas y escalables.
+
+html:HTML (HyperText Markup Language) es el lenguaje de marcado estándar para crear páginas web. Define la estructura y contenido de las páginas.
+que es html:HTML usa etiquetas para estructurar contenido web: encabezados, párrafos, imágenes, enlaces, formularios y más. Es la base de toda página web.
+etiquetas html:Etiquetas comunes: div (contenedor), p (párrafo), h1-h6 (encabezados), a (enlace), img (imagen), form (formulario), table (tabla), ul/ol (listas).
+html5:HTML5 es la versión más reciente de HTML. Añade elementos semánticos (header, footer, article), soporte multimedia (video, audio) y APIs modernas.
+
+css:CSS (Cascading Style Sheets) es el lenguaje usado para describir la presentación, diseño y estilo de páginas web escritas en HTML.
+que es css:CSS controla colores, fuentes, espaciado, diseño, animaciones y responsividad de las páginas web. Separa el contenido (HTML) del diseño.
+selectores css:Los selectores CSS identifican elementos HTML para aplicar estilos. Tipos: elemento (p), clase (.nombre), id (#nombre), atributo, pseudo-clases.
+flexbox:Flexbox es un modelo de diseño CSS para crear layouts flexibles y responsivos en una dimensión (fila o columna) de forma eficiente.
+grid css:CSS Grid es un sistema de diseño bidimensional para crear layouts complejos con filas y columnas de forma precisa.
+responsive design:El diseño responsive adapta sitios web a diferentes tamaños de pantalla usando media queries, grids fluidos y contenido flexible.
+
+sql:SQL (Structured Query Language) es el lenguaje estándar para gestionar y consultar bases de datos relacionales.
+que es sql:SQL permite crear, leer, actualizar y eliminar datos (CRUD) en bases de datos. Se usa en MySQL, PostgreSQL, Oracle, SQL Server y más.
+mysql:MySQL es un sistema de gestión de bases de datos relacional de código abierto. Es muy popular para aplicaciones web y usado por WordPress, Facebook, Twitter.
+postgresql:PostgreSQL es un sistema de base de datos relacional avanzado y de código abierto. Es conocido por su robustez, escalabilidad y cumplimiento de estándares.
+mongodb:MongoDB es una base de datos NoSQL orientada a documentos. Almacena datos en formato JSON flexible, ideal para datos no estructurados.
+nosql:NoSQL son bases de datos no relacionales diseñadas para big data y aplicaciones web en tiempo real. Tipos: documentos, clave-valor, grafos, columnas.
+
+git:Git es un sistema de control de versiones distribuido para rastrear cambios en código fuente. Fue creado por Linus Torvalds en 2005.
+github:GitHub es una plataforma de alojamiento de código que usa Git. Permite colaboración, revisión de código, issues, CI/CD y más.
+commit git:Un commit es un snapshot de cambios en Git. Guarda el estado del código en un momento específico con un mensaje descriptivo.
+branch git:Un branch (rama) en Git es una línea independiente de desarrollo. Permite trabajar en features sin afectar la rama principal (main/master).
+merge git:Merge combina cambios de diferentes branches. Integra el trabajo de múltiples desarrolladores en una rama común.
+
+inteligencia artificial:La inteligencia artificial (IA) es la simulación de procesos de inteligencia humana por máquinas, incluyendo aprendizaje, razonamiento y autocorrección.
+que es ia:La IA permite a las computadoras realizar tareas que requieren inteligencia humana: reconocimiento de voz, visión, toma de decisiones, traducción y más.
+tipos de ia:IA débil (específica, como Siri), IA fuerte (hipotética, consciencia general), IA reactiva, memoria limitada, teoría de la mente, autoconsciente.
+machine learning:Machine Learning (ML) es una rama de la IA que permite a las computadoras aprender de datos sin programación explícita para cada tarea específica.
+que es machine learning:ML usa algoritmos para encontrar patrones en datos y hacer predicciones. Se divide en: supervisado, no supervisado y por refuerzo.
+aprendizaje supervisado:En aprendizaje supervisado, el modelo aprende de datos etiquetados (input-output conocidos). Ejemplos: clasificación de imágenes, predicción de precios.
+aprendizaje no supervisado:Aprendizaje sin etiquetas. El modelo encuentra patrones ocultos en datos. Ejemplos: clustering, reducción de dimensionalidad, detección de anomalías.
+deep learning:Deep Learning usa redes neuronales profundas (muchas capas) para aprender representaciones complejas de datos como imágenes, audio y texto.
+red neuronal:Una red neuronal es un modelo inspirado en el cerebro con capas de nodos (neuronas) interconectados que procesan información y aprenden patrones.
+cnn:Las CNN (Convolutional Neural Networks) son redes especializadas en procesamiento de imágenes. Detectan bordes, formas y objetos automáticamente.
+rnn:Las RNN (Recurrent Neural Networks) procesan secuencias como texto o series temporales. Tienen memoria de estados anteriores.
+transformer:Los Transformers son arquitecturas de deep learning que usan mecanismos de atención. Revolucionaron el NLP (GPT, BERT, Claude).
+gpt:GPT (Generative Pre-trained Transformer) es un modelo de lenguaje de OpenAI que genera texto coherente. GPT-4 es la versión más avanzada.
+chatgpt:ChatGPT es un chatbot de IA desarrollado por OpenAI basado en GPT. Puede conversar, responder preguntas, escribir código y más.
+nlp:NLP (Natural Language Processing) es el campo de IA que permite a las computadoras entender, interpretar y generar lenguaje humano.
+
+algoritmo:Un algoritmo es una secuencia finita de pasos bien definidos para resolver un problema o realizar una tarea específica.
+que es algoritmo:Los algoritmos son la base de la programación. Ejemplos: algoritmos de ordenamiento, búsqueda, compresión, cifrado y optimización.
+complejidad algoritmo:La complejidad mide eficiencia: tiempo (cuánto tarda) y espacio (cuánta memoria usa). Se expresa con notación Big O.
+big o:Big O describe cómo crece el tiempo de ejecución de un algoritmo. O(1) constante, O(n) lineal, O(n²) cuadrático, O(log n) logarítmico.
+estructura de datos:Formas de organizar datos: arrays, listas enlazadas, pilas, colas, árboles, grafos, hash tables. Cada una optimiza operaciones específicas.
+array:Un array es una colección ordenada de elementos del mismo tipo, accesibles por índice. Acceso rápido O(1) pero tamaño fijo.
+lista enlazada:Lista donde cada elemento apunta al siguiente. Inserción/eliminación eficiente O(1) pero acceso secuencial O(n).
+pila stack:Estructura LIFO (Last In First Out). Usada en recursión, deshacer/rehacer, navegación de historial.
+cola queue:Estructura FIFO (First In First Out). Usada en sistemas de impresión, manejo de tareas, BFS en grafos.
+arbol:Estructura jerárquica con nodos padre-hijo. Árboles binarios, BST, AVL, heap. Usados en bases de datos, compresión, parsers.
+grafo:Colección de nodos conectados por aristas. Representan redes sociales, mapas, internet. Algoritmos: DFS, BFS, Dijkstra, Floyd-Warshall.
+
+fotosintesis:La fotosíntesis es el proceso por el cual las plantas convierten luz solar, agua y CO2 en glucosa y oxígeno usando clorofila en los cloroplastos.
+que es fotosintesis:Ecuación: 6CO2 + 6H2O + luz → C6H12O6 + 6O2. Ocurre en dos fases: reacciones luminosas (tilacoides) y ciclo de Calvin (estroma).
+clorofila:La clorofila es el pigmento verde que absorbe luz en fotosíntesis. Captura principalmente luz roja y azul, reflejando verde.
+respiracion celular:Proceso donde las células convierten glucosa y oxígeno en ATP (energía), CO2 y agua. Opuesto a fotosíntesis.
+mitosis:División celular que produce dos células hijas idénticas con el mismo número de cromosomas. Fases: profase, metafase, anafase, telofase.
+meiosis:División celular que produce cuatro células con la mitad de cromosomas (gametos). Permite variabilidad genética por recombinación.
+adn:El ADN (ácido desoxirribonucleico) es la molécula que almacena información genética en secuencias de nucleótidos (A, T, C, G).
+estructura adn:El ADN tiene estructura de doble hélice descubierta por Watson y Crick. Dos cadenas complementarias unidas por puentes de hidrógeno.
+arn:El ARN (ácido ribonucleico) es similar al ADN pero usa uracilo en vez de timina. Tipos: ARNm (mensajero), ARNt (transferencia), ARNr (ribosómico).
+proteinas:Las proteínas son macromoléculas formadas por aminoácidos. Realizan funciones estructurales, enzimáticas, transporte, defensa y señalización.
+enzimas:Las enzimas son proteínas catalizadoras que aceleran reacciones químicas en organismos vivos sin consumirse. Tienen alta especificidad.
+evolucion:La evolución es el cambio en características heredables de poblaciones a través de generaciones por selección natural, mutación y deriva genética.
+darwin:Charles Darwin propuso la teoría de evolución por selección natural. Los organismos mejor adaptados sobreviven y se reproducen más.
+seleccion natural:Mecanismo evolutivo donde individuos con rasgos ventajosos tienen mayor probabilidad de sobrevivir y reproducirse.
+mutacion:Cambio en la secuencia de ADN. Fuente de variabilidad genética. Pueden ser beneficiosas, neutrales o perjudiciales.
+genetica:Rama de filosofía que estudia moral: qué es correcto/incorrecto, bueno/malo. Teorías: deontología (deber), utilitarismo (consecuencias), ética virtud.
+moral:Conjunto de normas y valores que guían comportamiento humano. Varía por cultura, religión, época. Ética estudia fundamentos de moral.
+logica:Estudio del razonamiento válido. Estructura de argumentos, inferencias. Lógica formal (símbolos), informal (lenguaje natural). Base de matemáticas, ciencia, filosofía.
+
+test de turing:Prueba propuesta por Alan Turing (1950) para determinar si máquina puede exhibir inteligencia indistinguible de humano. Conversación con juez humano.
+alan turing:Matemático británico (1912-1954). Padre computación e IA. Descifró Enigma en WWII. Máquina de Turing. Perseguido por homosexualidad, murió trágicamente.
+enigma:Máquina de cifrado alemana en WWII. Turing y equipo Bletchley Park la descifraron, acortando guerra ~2 años, salvando millones de vidas.
+
+big bang:Teoría científica del origen del universo. Expansión desde singularidad extremadamente densa y caliente hace ~13,800 millones años. Evidencia: radiación fondo, expansión.
+origen universo:Big Bang hace 13.8 mil millones años. Primero: energía → partículas → átomos → estrellas → galaxias. Universo sigue expandiéndose.
+agujero negro:Región espaciotemporal con gravedad tan intensa que nada escapa, ni luz. Formados por colapso estrellas masivas. Centro: singularidad. Horizonte de eventos: punto sin retorno.
+stephen hawking:Físico teórico británico (1942-2018). Agujeros negros, cosmología, radiación Hawking. Breve historia del tiempo. ELA le paralizó, comunicaba con computadora.
+materia oscura:Materia invisible que no emite luz. ~27% del universo. Se detecta por efectos gravitacionales. Naturaleza desconocida.
+energia oscura:Forma misteriosa de energía (~68% universo) que causa expansión acelerada del universo. Naturaleza desconocida.
+nebulosa:Nube de gas y polvo interestelar. Cunas de estrellas. Tipos: emisión, reflexión, oscuras, planetarias. Hermosas en telescopios.
+supernova:Explosión estelar extremadamente brillante. Ocurre al final vida estrellas masivas. Crea elementos pesados. Puede dejar estrella neutrón o agujero negro.
+estrella neutron:Remanente de supernova. Extremadamente densa: masa Sol en esfera 20 km diámetro. Púlsares son estrellas neutrones que rotan rápido.
+pulsar:Estrella neutrones que emite radiación en haces mientras rota. Se observan como pulsos regulares. Relojes cósmicos precisos.
+exoplaneta:Planeta fuera de nuestro sistema solar. Miles descubiertos. Búsqueda de vida. Métodos: tránsito, velocidad radial. Kepler, TESS telescopios.
+telescopio:Instrumento para observar objetos distantes. Refractor (lentes), reflector (espejos), radio, espaciales. Hubble, James Webb revolucionaron astronomía.
+
+evolucion humana:Humanos evolucionaron de ancestros primates. Homo sapiens apareció hace ~300,000 años en África. Australopithecus, Homo habilis, erectus, neanderthalensis.
+homo sapiens:Especie humana moderna. Apareció en África hace 300,000 años. Características: cerebro grande, lenguaje complejo, cultura, herramientas avanzadas.
+neandertales:Especie humana extinta (Homo neanderthalensis). Vivieron Europa/Asia 400,000-40,000 años atrás. Coexistieron con sapiens. ADN mezclado (~2% en no-africanos).
+lucy:Fósil de Australopithecus afarensis (3.2 millones años). Descubierto Etiopía 1974. Evidencia de bipedismo temprano. Hembra adulta joven.
+bipedismo:Locomoción en dos patas. Característica humana clave. Liberó manos para herramientas. Evolucionó hace ~6-7 millones años.
+
+arqueologia:Ciencia que estudia culturas pasadas mediante restos materiales. Excavaciones, artefactos, estructuras. Reconstruye historia, vida cotidiana.
+fosil:Restos o evidencia de organismos preservados en rocas. Permiten estudiar vida pasada, evolución. Proceso: fosilización (mineralización).
+dinosaurio:Reptiles que dominaron Tierra era Mesozoica (252-66 millones años). Carnívoros (T-Rex), herbívoros (Triceratops). Voladores (pterosaurios) no eran dinosaurios técnicamente.
+tyrannosaurus rex:T-Rex, carnívoro gigante del Cretácico tardío. 12 metros largo, dientes 30 cm. Rey de depredadores. Extinción hace 66 millones años.
+extincion dinosaurios:Hace 66 millones años, asteroide impactó México (cráter Chicxulub). Cambio climático catastrófico. 75% especies extintas. Aves son descendientes dinosaurios.
+jurasico:Período geológico (201-145 millones años) de era Mesozoica. Apogeo dinosaurios, primeras aves, mamíferos pequeños. Pangea se fragmentaba.
+
+agua:H2O, compuesto esencial para vida. Propiedades únicas: disolvente universal, alta capacidad calorífica, densidad anómala. Cubre 71% Tierra.
+ciclo del agua:Evaporación (océanos) → condensación (nubes) → precipitación (lluvia/nieve) → escorrentía → infiltración → vuelta a océanos. Ciclo continuo.
+oceano:Grandes masas de agua salada. Cubren 71% superficie terrestre. Pacífico (más grande), Atlántico, Índico, Ártico, Antártico. Biodiversidad inmensa.
+oxigeno:Elemento químico (O), número atómico 8. Gas esencial para respiración aeróbica. 21% de atmósfera. Producido por fotosíntesis.
+hidrogeno:Elemento más simple y abundante del universo. Número atómico 1. Gas inflamable. Combustible potencial limpio. Forma agua con oxígeno.
+carbono:Elemento fundamental de vida orgánica. Número atómico 6. Forma 4 enlaces. Base de millones de compuestos. Formas: diamante, grafito, grafeno.
+tabla periodica:Organización de elementos químicos por número atómico y propiedades. 118 elementos. Grupos (columnas) y períodos (filas). Dmitri Mendeléyev (1869).
+oro:Elemento químico (Au), número atómico 79. Metal precioso, brillante, maleable, inoxidable. Usado en joyería, electrónica, inversión. Símbolo de riqueza.
+plata:Elemento químico (Ag), número atómico 47. Metal precioso, mejor conductor eléctrico. Joyería, monedas, fotografía, electrónica.
+hierro:Elemento químico (Fe), número atómico 26. Metal más usado. Componente de acero. Núcleo terrestre. Hemoglobina en sangre.
+cobre:Elemento químico (Cu), número atómico 29. Excelente conductor eléctrico/térmico. Color rojizo. Cables eléctricos, tuberías, monedas.
+
+transporte:Movimiento de personas, bienes de un lugar a otro. Medios: terrestre (auto, tren), aéreo (avión), marítimo (barco). Esencial para economía, sociedad.
+automovil:Vehículo motorizado de transporte terrestre. Karl Benz inventó primero (1885). Henry Ford lo hizo masivo (Modelo T). Evolución: híbridos, eléctricos, autónomos.
+avion:Aeronave más pesada que aire con alas fijas. Hermanos Wright primer vuelo (1903). Revolucionó viajes, comercio. Jets, supersónicos, drones.
+tren:Vehículo sobre rieles. Locomotora de vapor (1804). Alta velocidad: Shinkansen japonés (300+ km/h). Transporte masivo eficiente, menor contaminación que autos.
+barco:Vehículo acuático. Desde canoas prehistóricas hasta cruceros gigantes. Veleros, vapor, motor. Esencial para comercio internacional (contenedores).
+
+comunicacion:Transmisión de información entre emisor y receptor. Verbal (lenguaje), no verbal (gestos), escrita, visual. Medios: persona a persona, telecomunicaciones, mass media.
+lenguaje:Sistema de comunicación mediante signos vocales, escritos o gestuales. Humanos únicos en lenguaje complejo. ~7,000 idiomas vivos.
+idioma:Sistema de comunicación de comunidad lingüística. Español: 500M+ hablantes, 2da lengua materna. Inglés: lingua franca. Mandarín: más hablantes nativos.
+español:Idioma romance derivado del latín. Hablado en España, Latinoamérica, partes USA. 21 países oficiales. Rico en variaciones regionales.
+ingles:Idioma germánico occidental. Oficial en 58 países. Lengua franca internacional: negocios, ciencia, tecnología, aviación, diplomacia.
+mandarin:Idioma chino estándar. ~1,100 millones hablantes. Tonos (4+neutral), caracteres (no alfabeto). Más hablantes nativos del mundo.
+latin:Lengua muerta, hablada en antigua Roma. Origen de idiomas romances (español, francés, italiano, portugués, rumano). Usado en ciencia, derecho, iglesia católica.
+alfabeto:Conjunto de letras/símbolos que representan sonidos. Latino (26 letras), griego, cirílico, árabe. Escritura alfabética vs. pictográfica (chino).
+
+religion:Sistema de creencias espirituales, prácticas, valores. Explica origen, propósito vida, moral. Mayorías: cristianismo, islam, hinduismo, budismo, judaísmo.
+cristianismo:Religión abrahámica basada en enseñanzas de Jesucristo. ~2,400 millones seguidores. Ramas: catolicismo, protestantismo, ortodoxia. Biblia (Antiguo y Nuevo Testamento).
+islam:Religión abrahámica fundada por Mahoma (siglo VII). ~1,900 millones musulmanes. 5 pilares: shahada, salat, zakat, ayuno, hajj. Corán texto sagrado. Ramas: sunitas, chiitas.
+budismo:Religión/filosofía fundada por Buda (siglo VI a.C.). ~500 millones seguidores. Busca iluminación (nirvana), fin sufrimiento. 4 nobles verdades, óctuple sendero. No teísta.
+hinduismo:Religión más antigua (~1,500 a.C.), ~1,200 millones seguidores, principalmente India. Múltiples deidades (Brahma, Vishnu, Shiva), karma, reencarnación, dharma. Vedas textos sagrados.
+judaismo:Religión abrahámica monoteísta, ~15 millones judíos. Primer monoteísmo. Torá (5 primeros libros Biblia). Moisés, Abraham patriarcas. Israel tierra prometida.
+dios:Ser supremo en religiones teístas. Monoteísmo (un Dios: cristianismo, islam, judaísmo), politeísmo (muchos: hinduismo antiguo), panteísmo (Dios=naturaleza).
+biblia:Texto sagrado cristiano. Antiguo Testamento (39 libros, compartido con judaísmo) y Nuevo Testamento (27 libros sobre Jesús, apóstoles). Libro más vendido historia.
+coran:Texto sagrado del islam. Revelaciones de Alá a Mahoma. 114 suras (capítulos). Árabe original. Guía para musulmanes en fe y vida.
+jesus:Figura central cristianismo. Judío del siglo I. Cristianos creen: hijo de Dios, mesías, murió y resucitó. Enseñanzas: amor, perdón, reino de Dios.
+buda:Siddhartha Gautama (563-483 a.C.), fundador budismo. Príncipe nepalí que renunció riquezas, alcanzó iluminación bajo árbol Bodhi. Enseñó camino al nirvana.
+
+psicologia:Ciencia que estudia mente, comportamiento humano. Cognición, emoción, percepción, personalidad, desarrollo, psicopatología, relaciones sociales.
+freud:Sigmund Freud (1856-1939), fundador psicoanálisis. Inconsciente, interpretación sueños, id/ego/superego, complejos. Revolucionó comprensión mente.
+psicoanalisis:Teoría y terapia de Freud. Explora inconsciente mediante asociación libre, análisis sueños, transferencia. Busca insight de conflictos reprimidos.
+consciente inconsciente:Consciente: pensamientos, percepciones actuales. Inconsciente: memorias, deseos, traumas reprimidos que influyen comportamiento sin darnos cuenta.
+depresion:Trastorno mental con tristeza persistente, pérdida de interés, cambios sueño/apetito, fatiga, pensamientos negativos. Tratable con terapia, medicación.
+ansiedad:Respuesta normal a estrés. Trastorno: miedo/preocupación excesiva, persistente, interfiere con vida. Tipos: generalizada, pánico, fobias, social.
+inteligencia emocional:Capacidad de reconocer, entender y gestionar propias emociones y de otros. Empatía, autorregulación, motivación, habilidades sociales.
+memoria:Capacidad de codificar, almacenar y recuperar información. Tipos: corto plazo (temporal), largo plazo (permanente), episódica (eventos), semántica (hechos).
+neurociencia:Estudio del sistema nervioso: cerebro, neuronas, cognición, comportamiento. Interdisciplinaria: biología, psicología, medicina, inteligencia artificial.
+neurona:Célula nerviosa que transmite señales eléctricas/químicas. Partes: soma (cuerpo), dendritas (reciben), axón (envía), sinapsis (conexión). 86 mil millones en cerebro.
+
+educacion:Proceso de facilitar aprendizaje, adquisición de conocimientos, habilidades, valores. Formal (escuela), informal (experiencia), no formal (talleres).
+universidad:Institución de educación superior. Enseñanza, investigación. Otorga grados: licenciatura, maestría, doctorado. Primeras: Bolonia, Oxford, Salamanca (medievales).
+aprendizaje:Proceso de adquirir conocimiento/habilidades mediante estudio, experiencia, enseñanza. Teorías: conductismo, cognitivismo, constructivismo.
+inteligencia:Capacidad mental: razonar, resolver problemas, comprender, aprender. Controversia sobre definición, medición (CI), tipos (lógico-matemática, lingüística, emocional).
+
+arte contemporaneo:Arte de finales siglo XX-presente. Diverso: conceptual, instalaciones, performance, arte digital. Cuestiona qué es arte. Banksy, Koons, Hirst.
+fotografia:Arte/técnica de capturar imágenes con luz. Cámara oscura → daguerrotipo (1839) → film → digital. Medio artístico y documental.
+cine:Arte de imágenes en movimiento. Hermanos Lumière (1895). Hollywood, Bollywood. Géneros: drama, comedia, acción, terror, ciencia ficción. Directores: Hitchcock, Kubrick, Spielberg.
+hollywood:Centro de industria cinematográfica USA (Los Ángeles). Estudios: Warner, Disney, Universal, Paramount. Produce mayoría de blockbusters mundiales.
+
+deporte:Actividad física competitiva o recreativa. Reglas, técnica, estrategia. Beneficios: salud, carácter, social. Profesionales, olímpicos, amateur.
+futbol:Deporte más popular del mundo. 11 jugadores, anotar goles en portería rival. Mundial cada 4 años. Pelé, Maradona, Messi, Ronaldo leyendas.
+mundial futbol:Copa Mundial FIFA, torneo cada 4 años. 32 selecciones (48 desde 2026). Brasil más ganador (5). Evento deportivo más visto.
+basquetbol:Deporte inventado por James Naismith (1891). 5 jugadores, anotar en aro 3.05m altura. NBA liga profesional más famosa. Jordan, LeBron, Kobe leyendas.
+tenis:Deporte de raqueta, individual o dobles. Golpear pelota sobre red a área rival. Grand Slams: Wimbledon, US Open, Roland Garros, Australian Open.
+olimpiadas:Juegos Olímpicos, evento deportivo internacional cada 4 años (verano e invierno). Origen: Grecia antigua. Modernos desde 1896 (Atenas).
+
+medicina:Ciencia y práctica de diagnosticar, tratar, prevenir enfermedades. Ramas: cirugía, pediatría, cardiología, oncología, psiquiatría, medicina interna.
+antibiotico:Medicamento que mata o inhibe bacterias. Fleming descubrió penicilina (1928). Revolucionó medicina. Problema: resistencia antibiótica por uso excesivo.
+vacuna:Preparación antigénica que produce inmunidad sin enfermedad. Jenner (viruela 1796). Erradicaron viruela, casi polio. Previenen sarampión, influenza, COVID.
+adn prueba:Análisis genético usado en medicina (diagnóstico, paternidad), forense (identificación), genealogía. Secuencia única (excepto gemelos idénticos).
+organo:Estructura corporal con función específica. Vitales: corazón, cerebro, pulmones, hígado, riñones. Trasplantes salvan vidas.
+hospital:Institución que brinda atención médica. Emergencias, cirugías, internación, diagnóstico. Médicos, enfermeras, tecnología.
+
+cafe:Bebida preparada de granos tostados de planta Coffea. Estimulante (cafeína). Origen: Etiopía. Segundo commodity más comerciado (tras petróleo).
+te:Bebida de hojas de Camellia sinensis. Origen: China. Tipos: negro, verde, oolong, blanco. Antioxidantes, menos cafeína que café.
+chocolate:Alimento de semillas cacao. Origen: Mesoamérica. Aztecas/mayas lo valoraban. Tipos: negro, leche, blanco. Teobromina (estimulante suave).
+pizza:Comida italiana de masa con salsa tomate, queso, ingredientes. Popularizada en Nápoles. Margherita (clásica). Variaciones infinitas.
+sushi:Comida japonesa: arroz avinagrado con pescado crudo u otros ingredientes. Tipos: nigiri, maki, sashimi. Wasabi, jengibre, salsa soja.
+
+ayuda:¡Claro! Puedo ayudarte con explicaciones, cálculos, juegos y conversación. ¿Qué necesitas?
+no entiendo:Déjame explicarlo de otra manera o con más detalle. ¿Qué parte específica te genera dudas?
+explica mejor:Entiendo. Voy a darte una explicación más clara y con ejemplos para que sea más fácil de comprender.
+que significa:Es un concepto que se refiere a... ¿Qué término específico quieres que te explique?
+dame ejemplo:Claro, te daré ejemplos concretos para que lo entiendas mejor.
+para que sirve:Tiene múltiples aplicaciones y usos prácticos. ¿De qué tema específico quieres saber sus aplicaciones?
+como funciona:Te explicaré el funcionamiento paso a paso de manera simple y clara.
+diferencia entre:Las principales diferencias son... ¿Qué dos conceptos quieres que compare?
+ventajas:Las ventajas principales incluyen varios beneficios importantes.
+desventajas:También tiene algunas limitaciones o aspectos negativos a considerar.
+historia de:La historia de este tema es fascinante y se remonta a...
+quien invento:Fue inventado/descubierto por... en el año...
+cuando se creo:Se creó/descubrió en el año...
+donde se encuentra:Se encuentra ubicado en... o está presente en...
+cuantos hay:Existen múltiples... con diferentes características.
+mas famoso:El más famoso o reconocido es...
+mas importante:El aspecto más importante o fundamental es...
+en resumen:En resumen, los puntos clave son...
+curiosidad:Dato curioso: ¿Sabías que...?
+aprende mas:Para aprender más sobre este tema, puedes investigar sobre...
+recomienda:Te recomendaría explorar o considerar...
+opinion:Desde una perspectiva objetiva, podemos analizar que...
+futuro:Las tendencias futuras indican que...
+actualidad:En la actualidad, el estado de esto es...
+problema:El problema principal o desafío es...
+solucion:Las posibles soluciones incluyen...
+consejo:Un buen consejo sería...
+error comun:Un error común es confundir o pensar que...
+mito:Es un mito común pero en realidad...
+verdad:La verdad es que...
+falso:Eso es falso o incorrecto porque...
+cierto:Sí, es cierto que...
+compara:Comparando ambos, las similitudes y diferencias son...
+mejor:El mejor o más recomendado es...
+peor:Lo menos recomendado o efectivo es...La genética estudia la herencia y variación de características. Fundada por Gregor Mendel con sus experimentos en guisantes.
+cromosomas:Estructuras que contienen ADN enrollado. Los humanos tienen 23 pares (46 total). Determinan características hereditarias.
+celula:Unidad básica de vida. Tipos: procariotas (sin núcleo, bacterias) y eucariotas (con núcleo, animales/plantas).
+membrana celular:Barrera que rodea la célula, controla entrada/salida de sustancias. Es semipermeable y tiene estructura de bicapa lipídica.
+mitocondria:Organelo que genera ATP (energía) mediante respiración celular. Tiene su propio ADN. "Central eléctrica de la célula".
+cloroplasto:Organelo de células vegetales donde ocurre fotosíntesis. Contiene clorofila y tiene doble membrana.
+nucleo celular:Centro de control de células eucariotas. Contiene ADN organizado en cromosomas y controla expresión génica.
+bacteria:Microorganismos unicelulares procariotas. Pueden ser beneficiosas (flora intestinal) o patógenas (causar enfermedades).
+virus:Agentes infecciosos microscópicos que necesitan células huésped para reproducirse. No son considerados seres vivos.
+sistema inmune:Sistema de defensa del cuerpo contra infecciones. Incluye barreras físicas, células (leucocitos) y anticuerpos.
+vacuna:Preparación que estimula el sistema inmune para crear inmunidad contra enfermedades sin causar la enfermedad.
+ecosistema:Comunidad de organismos interactuando con su ambiente físico. Incluye productores, consumidores y descomponedores.
+cadena alimenticia:Secuencia de transferencia de energía: productores → herbívoros → carnívoros → descomponedores.
+biodiversidad:Variedad de vida en la Tierra: diversidad genética, de especies y de ecosistemas. Esencial para estabilidad ambiental.
+
+tierra:La Tierra es el tercer planeta del sistema solar y el único conocido con vida. Tiene 4,540 millones de años, 70% océanos, atmósfera protectora.
+capas tierra:Núcleo interno (sólido), núcleo externo (líquido), manto (viscoso) y corteza (sólida). El núcleo genera campo magnético.
+atmosfera:Capa de gases que rodea la Tierra. Capas: troposfera, estratosfera (ozono), mesosfera, termosfera, exosfera. Protege de radiación.
+sistema solar:Sistema formado por el Sol y objetos que orbitan: 8 planetas, planetas enanos, lunas, asteroides, cometas. Edad: 4,600 millones de años.
+sol:Estrella del sistema solar, tipo G (enana amarilla). Genera energía por fusión nuclear (hidrógeno → helio). Temperatura: 15 millones °C en núcleo.
+como funciona el sol:En el núcleo del Sol, átomos de hidrógeno se fusionan formando helio, liberando energía. Esta energía tarda miles de años en llegar a la superficie.
+luna:Satélite natural de la Tierra. Diámetro: 3,474 km. Orbita en 27.3 días. Causa mareas por atracción gravitacional. No tiene atmósfera.
+fases lunares:Nueva, creciente, cuarto creciente, gibosa creciente, llena, gibosa menguante, cuarto menguante, menguante. Ciclo: 29.5 días.
+eclipse:Eclipse solar: Luna bloquea Sol. Eclipse lunar: Tierra bloquea luz solar a Luna. Requieren alineación precisa Sol-Tierra-Luna.
+mercurio planeta:Planeta más cercano al Sol. Pequeño, sin atmósfera, temperatura extrema (-173°C noche, 427°C día), muchos cráteres.
+venus:Segundo planeta. Tamaño similar a Tierra pero inhabitable. Atmósfera densa de CO2, efecto invernadero extremo, 462°C, nubes de ácido sulfúrico.
+marte:Cuarto planeta, "planeta rojo" por óxido de hierro. Tiene agua congelada, atmósfera delgada de CO2, dos lunas (Fobos y Deimos).
+vida en marte:Posible vida microbiana pasada. Evidencia de agua líquida antigua. Rovers buscan signos de vida. Planes de colonización futura.
+jupiter:Planeta más grande, gigante gaseoso. 79 lunas conocidas, Gran Mancha Roja (tormenta gigante), anillos débiles, protege Tierra de asteroides.
+saturno:Gigante gaseoso famoso por sus espectaculares anillos de hielo y roca. 82 lunas, Titán (luna más grande con atmósfera densa).
+urano:Gigante de hielo con eje de rotación inclinado 98°. Color azul verdoso por metano. 27 lunas, anillos verticales, temperatura -224°C.
+neptuno:Planeta más lejano, gigante de hielo azul intenso. Vientos más rápidos del sistema solar (2,100 km/h), Gran Mancha Oscura.
+pluton:Planeta enano en cinturón de Kuiper. Reclasificado en 2006. Órbita excéntrica, 5 lunas, corazón de hielo de nitrógeno.
+asteroide:Cuerpos rocosos que orbitan el Sol. Mayoría en cinturón entre Marte y Júpiter. Pueden impactar planetas causando extinciones.
+cometa:Cuerpos helados que desarrollan cola al acercarse al Sol. Núcleo de hielo y polvo, órbitas elípticas, cometa Halley (cada 76 años).
+via lactea:Nuestra galaxia, tipo espiral barrada. Contiene 200-400 mil millones de estrellas, sistema solar a 27,000 años luz del centro.
+galaxia:Sistema masivo de estrellas, gas, polvo y materia oscura. Tipos: espirales, elípticas, irregulares. Hay billones en el universo.
+universo:Todo lo que existe: espacio, tiempo, materia, energía. Observable: 93 mil millones de años luz de diámetro, 2 billones de galaxias.
+
+gravedad:Fuerza de atracción entre objetos con masa. Newton la describió (F=G×m1×m2/r²). Einstein: curvatura del espacio-tiempo.
+que es gravedad:La gravedad mantiene planetas en órbita, objetos en el suelo, galaxias unidas. Más masa = más gravedad. Distancia reduce fuerza.
+isaac newton:Físico inglés (1643-1727). Leyes del movimiento, ley de gravitación universal, cálculo, óptica. Manzana inspiró teoría de gravedad.
+velocidad luz:299,792,458 m/s en vacío (constante c). Nada puede viajar más rápido. Base de relatividad de Einstein. Luz tarda 8 min del Sol a Tierra.
+teoria relatividad:Einstein revolucionó física con dos teorías. Especial (1905): espacio-tiempo, E=mc². General (1916): gravedad es curvatura espacio-tiempo.
+relatividad especial:Velocidad luz es constante, tiempo/espacio relativos. Paradoja gemelos: tiempo más lento a alta velocidad. Masa aumenta acercándose a c.
+relatividad general:Gravedad no es fuerza sino curvatura del espacio-tiempo por masa. Predice agujeros negros, ondas gravitacionales, lente gravitacional.
+energia:Capacidad de realizar trabajo. Formas: cinética, potencial, térmica, química, nuclear, eléctrica. Ley conservación: no se crea ni destruye.
+formula einstein:E=mc² relaciona energía (E) con masa (m) y velocidad luz (c). Pequeña masa = enorme energía. Base de energía nuclear.
+atomo:Unidad básica de materia. Núcleo (protones +, neutrones) y electrones - orbitando. 99.9% del átomo es espacio vacío.
+proton:Partícula subatómica con carga positiva en el núcleo. Número de protones define el elemento (hidrógeno=1, carbono=6, oro=79).
+neutron:Partícula sin carga en núcleo. Isótopos tienen diferente número de neutrones. Neutrón libre se desintegra en ~10 minutos.
+electron:Partícula con carga negativa que orbita el núcleo. Determina enlaces químicos y electricidad. Masa: 1/1836 del protón.
+cuantica:Mecánica cuántica estudia partículas subatómicas. Principios: dualidad onda-partícula, incertidumbre de Heisenberg, superposición.
+fisica cuantica:En escala cuántica, partículas se comportan extrañamente: pueden estar en dos lugares, atravesar barreras, entrelazarse instantáneamente.
+particulas subatomicas:Quarks (forman protones/neutrones), leptones (electrones, neutrinos), bosones (fotones, Higgs). Estudiadas en aceleradores.
+luz:Radiación electromagnética visible (380-700 nm). Dualidad onda-partícula (fotones). Velocidad máxima del universo.
+espectro electromagnetico:Ondas de radio, microondas, infrarrojo, luz visible, ultravioleta, rayos X, rayos gamma. Ordenadas por frecuencia/longitud de onda.
+ondas:Perturbación que transfiere energía. Mecánicas (sonido, requieren medio) y electromagnéticas (luz, viajan en vacío).
+sonido:Onda mecánica longitudinal. Viaja por vibración de moléculas. Velocidad: 343 m/s en aire. Características: frecuencia, amplitud, timbre.
+electricidad:Flujo de carga eléctrica (electrones). Corriente: directa (DC) o alterna (AC). Medida: voltios (V), amperios (A), watts (W).
+magnetismo:Fuerza de atracción/repulsión entre materiales. Polos: norte y sur. Tierra es imán gigante. Electroimanes: electricidad genera magnetismo.
+termodinamica:Estudia calor y energía. Leyes: 1ra conservación energía, 2da entropía aumenta, 3ra cero absoluto inalcanzable, 0 equilibrio térmico.
+entropia:Medida de desorden en sistema. Segunda ley: entropía del universo siempre aumenta. Explica por qué procesos son irreversibles.
+
+matematica:Ciencia que estudia números, formas, patrones y relaciones abstractas usando lógica y razonamiento deductivo.
+que es matematica:Las matemáticas son el lenguaje de la ciencia. Se dividen en: aritmética, álgebra, geometría, cálculo, estadística, lógica.
+algebra:Rama que usa símbolos y letras para representar números y cantidades en fórmulas y ecuaciones. Ejemplos: 2x + 5 = 15, ax² + bx + c = 0.
+ecuacion:Igualdad matemática con incógnitas. Resolver = encontrar valores que satisfacen la igualdad. Lineal: grado 1, cuadrática: grado 2.
+geometria:Estudia propiedades de figuras y espacios. Geometría euclidiana (plana), analítica (coordenadas), diferencial (superficies curvas).
+triangulo:Polígono de 3 lados. Tipos: equilátero (3 lados iguales), isósceles (2 iguales), escaleno (diferentes). Suma ángulos internos = 180°.
+circulo:Figura plana donde todos los puntos están a igual distancia del centro. Radio (r), diámetro (2r), circunferencia (2πr), área (πr²).
+numero pi:π ≈ 3.14159265359... Constante irracional: relación circunferencia/diámetro. Infinitos decimales no periódicos. Fundamental en geometría.
+teorema pitagoras:En triángulo rectángulo: a² + b² = c² (catetos² = hipotenusa²). Permite calcular distancias, base de trigonometría.
+trigonometria:Estudia relaciones entre ángulos y lados de triángulos. Funciones: seno, coseno, tangente. Aplicaciones: navegación, física, ingeniería.
+calculo:Rama matemática del cambio continuo. Cálculo diferencial (derivadas, tasas de cambio) e integral (áreas, acumulación).
+derivada:Mide tasa de cambio instantánea. Pendiente de tangente en curva. Aplicaciones: velocidad, optimización, máximos/mínimos.
+integral:Operación inversa de derivada. Calcula área bajo curva, volumen, trabajo, probabilidad acumulada.
+limite:Concepto fundamental del cálculo. Valor al que se aproxima función cuando variable se acerca a un punto.
+numero e:e ≈ 2.71828... Base de logaritmo natural. Aparece en crecimiento exponencial, interés compuesto, probabilidad.
+logaritmo:Operación inversa de exponenciación. log_b(x) = y significa b^y = x. Propiedades: producto, cociente, potencia.
+numero primo:Entero mayor que 1 divisible solo por 1 y sí mismo. Ejemplos: 2, 3, 5, 7, 11, 13, 17, 19, 23. Infinitos primos.
+numero fibonacci:Secuencia: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34... Cada término = suma de dos anteriores. Aparece en naturaleza (espirales, flores).
+numero complejo:Extensión de números reales. Forma: a + bi donde i = √(-1). Permiten resolver ecuaciones sin solución real como x² + 1 = 0.
+estadistica:Ciencia de recolección, análisis e interpretación de datos. Descriptiva (resumir datos) e inferencial (conclusiones de muestras).
+probabilidad:Medida de certeza de eventos. P(evento) = casos favorables / casos posibles. Rango: 0 (imposible) a 1 (seguro).
+media:Promedio aritmético. Suma de valores dividida por cantidad. Medida de tendencia central sensible a valores extremos.
+mediana:Valor central cuando datos están ordenados. Menos afectada por outliers que la media.
+moda:Valor más frecuente en conjunto de datos. Puede haber múltiples modas o ninguna.
+desviacion estandar:Medida de dispersión. Cuánto se desvían datos del promedio. Raíz cuadrada de varianza.
+correlacion:Relación entre dos variables. Positiva (aumentan juntas), negativa (una aumenta, otra disminuye), nula (independientes).
+matriz:Arreglo rectangular de números. Operaciones: suma, multiplicación, determinante, inversa. Aplicaciones: transformaciones, sistemas ecuaciones.
+vector:Magnitud con dirección. Representado con coordenadas. Operaciones: suma, producto escalar, producto vectorial. Usos: física, gráficos.
+conjunto:Colección de elementos. Operaciones: unión, intersección, diferencia, complemento. Base de teoría de conjuntos y lógica matemática.
+
+segunda guerra mundial:Conflicto global (1939-1945) entre Aliados (USA, UK, URSS, China) y Eje (Alemania, Italia, Japón). Causas: Tratado Versalles, crisis económica, fascismo. 70-85 millones de muertos.
+holocausto:Genocidio sistemático de 6 millones de judíos por Nazi Alemania (1941-1945). También persiguieron gitanos, homosexuales, discapacitados, opositores políticos.
+hitler:Adolf Hitler (1889-1945), líder Nazi de Alemania. Responsable Segunda Guerra Mundial y Holocausto. Ideología fascista, nacionalsocialista, antisemita.
+pearl harbor:Ataque japonés a base naval USA en Hawái (7 dic 1941). 2,403 muertos. Provocó entrada de Estados Unidos a la Segunda Guerra Mundial.
+batalla stalingrado:Batalla decisiva (1942-1943) donde URSS derrotó a Alemania. Punto de inflexión en frente oriental. 2 millones de bajas totales.
+dia d:6 junio 1944, desembarco aliado en Normandía (Francia). Operación Overlord. Inicio de liberación de Europa occidental del control nazi.
+bomba atomica:Arma nuclear. USA lanzó bombas en Hiroshima (6 ago) y Nagasaki (9 ago) 1945. Japón se rindió. 200,000+ muertos. Inicio era atómica.
+primera guerra mundial:La Gran Guerra (1914-1918). Aliados vs Imperios Centrales. Causas: nacionalismo, imperialismo, alianzas. 17 millones de muertos. Guerra de trincheras.
+revolucion francesa:Período de cambio radical en Francia (1789-1799). Derrocó monarquía absoluta, estableció república. Lema: Libertad, Igualdad, Fraternidad.
+napoleon:Napoleón Bonaparte (1769-1821), emperador francés. Conquistó gran parte de Europa. Código Napoleónico. Derrotado en Waterloo (1815). Exiliado a Santa Elena.
+revolucion industrial:Transformación económica y social (1760-1840) iniciada en Inglaterra. Mecanización, fábricas, urbanización, ferrocarriles. Cambió el mundo.
+imperio romano:Una de las civilizaciones más influyentes (27 a.C.-476 d.C.). Capital: Roma. Dominó Europa, Norte África, Oriente Medio. Legado: derecho, arquitectura, latín.
+julio cesar:General y político romano (100-44 a.C.). Conquistó Galia, cruzó Rubicón, dictador. Asesinado en senado. "Et tu, Brute?"
+caida imperio romano:Imperio Occidental cayó en 476 d.C. Causas: invasiones bárbaras, crisis económica, división, corrupción. Imperio Oriental (Bizancio) duró hasta 1453.
+edad media:Período europeo (476-1492). Feudalismo, poder de iglesia católica, cruzadas, peste negra. Entre caída de Roma y Renacimiento.
+renacimiento:Movimiento cultural (siglos XIV-XVII) en Europa. Renovación arte, ciencia, humanismo. Figuras: Leonardo, Miguel Ángel, Rafael, Maquiavelo.
+leonardo da vinci:Polímata italiano (1452-1519). Pintor (Mona Lisa, Última Cena), inventor, científico, arquitecto. Genio del Renacimiento.
+descubrimiento america:Cristóbal Colón llegó a América (12 oct 1492) buscando ruta a Asia. Cambió historia mundial. Inicio colonización europea.
+conquista peru:Francisco Pizarro conquistó Imperio Inca (1532-1533). Capturó Atahualpa en Cajamarca. Fin de civilización inca, inicio Virreinato del Perú.
+imperio inca:Civilización precolombina más grande de Sudamérica (1438-1533). Capital: Cusco. Machu Picchu, caminos, quipus. Cayó ante españoles.
+machu picchu:Ciudadela inca en Andes peruanos (siglo XV). Descubierta por Hiram Bingham (1911). Patrimonio de la Humanidad. Maravilla del mundo moderno.
+independencia peru:Proclamada por San Martín (28 jul 1821) en Lima. Consolidada tras batallas de Junín y Ayacucho (1824) por Bolívar y Sucre.
+simon bolivar:Libertador (1783-1830). Independizó Bolivia, Colombia, Ecuador, Perú, Venezuela de España. Soñó con América Latina unida.
+independencia eeuu:Declarada el 4 julio 1776. Colonias americanas se independizaron de Gran Bretaña. George Washington primer presidente. Constitución (1787).
+guerra civil americana:Guerra en USA (1861-1865) entre Norte (Unión) y Sur (Confederación). Sobre esclavitud y derechos estados. Victoria del Norte. 620,000 muertos.
+abraham lincoln:16° presidente USA (1861-1865). Abolió esclavitud (Proclamación Emancipación 1863). Asesinado por John Wilkes Booth en teatro.
+martin luther king:Líder derechos civiles afroamericanos (1929-1968). Discurso "I Have a Dream". Resistencia no violenta. Premio Nobel Paz 1964. Asesinado.
+guerra fria:Tensión geopolítica (1947-1991) entre USA (capitalismo) y URSS (comunismo). Carrera armamentística, espacial. No guerra directa. Cayó Muro Berlín 1989.
+muro de berlin:Muro que dividió Berlín Este/Oeste (1961-1989). Símbolo de Guerra Fría. Cayó el 9 noviembre 1989, marcando fin de división europea.
+
+cervantes:Miguel de Cervantes Saavedra (1547-1616), escritor español. Autor de Don Quijote de la Mancha, obra cumbre de literatura española y universal.
+don quijote:Novela de Cervantes (1605-1615). Caballero idealista Quijote y escudero Sancho Panza. Sátira de libros de caballerías. Obra más traducida tras Biblia.
+shakespeare:William Shakespeare (1564-1616), dramaturgo y poeta inglés. 37 obras: Romeo y Julieta, Hamlet, Macbeth, Otelo. El más grande escritor en inglés.
+hamlet:Tragedia de Shakespeare. Príncipe de Dinamarca busca vengar asesinato de su padre. "Ser o no ser, esa es la cuestión". Dilema existencial.
+literatura:Arte de expresión mediante palabra escrita. Géneros: narrativa (novela, cuento), lírica (poesía), dramática (teatro), ensayo.
+novela:Narración extensa en prosa. Personajes desarrollados, trama compleja. Ejemplos: Don Quijote, Cien años de soledad, 1984, Orgullo y prejuicio.
+poesia:Género literario que usa recursos estilísticos: ritmo, métrica, rima, metáforas. Expresa emociones, ideas, belleza. Verso libre o estructurado.
+cuento:Narración breve con pocos personajes, acción concentrada. Maestros: Poe, Borges, Chéjov, Cortázar. Requiere impacto y economía narrativa.
+borges:Jorge Luis Borges (1899-1986), escritor argentino. Cuentos fantásticos: Ficciones, El Aleph. Temas: laberintos, infinito, tiempo, identidad.
+garcia marquez:Gabriel García Márquez (1927-2014), escritor colombiano. Nobel 1982. Cien años de soledad, realismo mágico. Creador de Macondo.
+realismo magico:Estilo literario latinoamericano que mezcla realidad con elementos fantásticos de forma natural. García Márquez, Alejo Carpentier, Isabel Allende.
+pablo neruda:Poeta chileno (1904-1973), Nobel 1971. Veinte poemas de amor, Canto general. Poesía amorosa, social y política. "Puedo escribir los versos más tristes".
+octavio paz:Poeta y ensayista mexicano (1914-1998), Nobel 1990. El laberinto de la soledad. Reflexión sobre identidad mexicana y latinoamericana.
+vargas llosa:Mario Vargas Llosa (1936-), escritor peruano-español. Nobel 2010. La ciudad y los perros, Conversación en La Catedral. Boom latinoamericano.
+boom latinoamericano:Movimiento literario (1960-1970). García Márquez, Vargas Llosa, Cortázar, Fuentes. Renovó narrativa, proyección internacional.
+
+beethoven:Ludwig van Beethoven (1770-1827), compositor alemán. Transición clasicismo-romanticismo. 9 sinfonías, 32 sonatas piano. Sordo en madurez, siguió componiendo.
+novena sinfonia:Última sinfonía de Beethoven (1824). 4° movimiento: Oda a la Alegría (texto Schiller). Himno de Unión Europea. Obra maestra universal.
+mozart:Wolfgang Amadeus Mozart (1756-1791), compositor austriaco. Niño prodigio. 600+ obras: óperas, sinfonías, conciertos. Don Giovanni, La flauta mágica, Réquiem.
+bach:Johann Sebastian Bach (1685-1750), compositor alemán barroco. Maestro del contrapunto. Tocata y fuga, Conciertos Brandemburgo, Pasiones.
+musica clasica:Música de tradición occidental académica. Períodos: medieval, renacentista, barroco, clásico, romántico, moderno, contemporáneo.
+opera:Género teatral musical. Combina canto, orquesta, actuación, escenografía. Compositores: Verdi, Wagner, Puccini, Mozart. La Traviata, Carmen, Tosca.
+musica:Arte de organizar sonidos y silencios en tiempo. Elementos: melodía, armonía, ritmo, timbre, dinámica. Lenguaje universal de expresión.
+rock:Género musical surgido en 1950s. Guitarra eléctrica, batería, bajo. Subgéneros: rock clásico, hard rock, punk, metal, alternativo.
+jazz:Género musical originado en comunidades afroamericanas (Nueva Orleans, 1910s). Improvisación, swing, blues. Armstrong, Coltrane, Davis, Fitzgerald.
+blues:Música afroamericana raíz del jazz y rock. Expresión de melancolía, lucha. Escala blues, estructura 12 compases. B.B. King, Muddy Waters.
+hip hop:Cultura urbana de Bronx (1970s). Elementos: rap (música), breakdance, graffiti, DJing. Protesta social, narrativa de la calle.
+
+pintura:Arte de aplicar pigmentos en superficie para crear imágenes. Técnicas: óleo, acuarela, acrílico, fresco, temple.
+arte:Expresión creativa humana. Formas: pintura, escultura, arquitectura, música, literatura, danza, cine, fotografía. Comunica ideas, emociones, belleza.
+renacimiento arte:Arte (siglos XV-XVI) caracterizado por realismo, perspectiva, humanismo, estudio anatomía. Leonardo, Miguel Ángel, Rafael, Botticelli.
+mona lisa:Pintura de Leonardo da Vinci (1503-1519). Retrato de Lisa Gherardini. Famosa por sonrisa enigmática. En Museo Louvre, París.
+miguel angel:Michelangelo Buonarroti (1475-1564), escultor y pintor italiano. David, Piedad, Capilla Sixtina (techo y Juicio Final). Genio del Renacimiento.
+capilla sixtina:Capilla en Vaticano. Techo pintado por Miguel Ángel (1508-1512): Creación de Adán. Obra maestra del arte occidental.
+van gogh:Vincent van Gogh (1853-1890), pintor holandés postimpresionista. Noche estrellada, Girasoles, Autorretrato. 2,000+ obras. Vendió solo 1 en vida.
+picasso:Pablo Picasso (1881-1973), pintor español. Cofundador cubismo. Guernica, Las señoritas de Avignon. Uno de los artistas más influyentes del siglo XX.
+cubismo:Movimiento artístico (1907-1914). Representa objetos desde múltiples perspectivas simultáneas. Formas geométricas. Picasso, Braque.
+surrealismo:Movimiento artístico (1920s). Exploración del inconsciente, sueños, automatismo. Dalí, Magritte, Miró. Influencia de Freud.
+dali:Salvador Dalí (1904-1989), pintor español surrealista. La persistencia de la memoria (relojes derretidos). Estilo onírico, técnica impecable, excéntrico.
+frida kahlo:Pintora mexicana (1907-1954). Autorretratos simbólicos. Exploró identidad, dolor, cultura mexicana. Ícono feminista, estilo único.
+
+computadora:Máquina electrónica programable que procesa datos. Componentes: CPU, RAM, almacenamiento, entrada/salida. Personal (PC), servidor, mainframe, supercomputadora.
+como funciona computadora:CPU ejecuta instrucciones, RAM almacena datos temporales, disco guarda permanente. Sistema operativo gestiona recursos. Programas dan instrucciones.
+cpu:Unidad Central de Procesamiento. "Cerebro" de computadora. Ejecuta instrucciones, cálculos. Medida en GHz. Intel, AMD principales fabricantes.
+ram:Random Access Memory. Memoria temporal rápida. Almacena programas y datos en uso. Volátil (se borra al apagar). Más RAM = mejor multitarea.
+disco duro:Almacenamiento permanente de datos. HDD (mecánico, barato, lento) o SSD (flash, rápido, caro). Medido en GB/TB.
+sistema operativo:Software que gestiona hardware y ejecuta programas. Windows, macOS, Linux, Android, iOS. Interfaz entre usuario y hardware.
+windows:Sistema operativo de Microsoft. Más usado en PC. Interfaz gráfica, compatible con mayoría de software. Versiones: 95, XP, 7, 10, 11.
+linux:Sistema operativo de código abierto basado en Unix. Seguro, personalizable, gratuito. Distribuciones: Ubuntu, Debian, Fedora. Domina servidores.
+internet:Red global de computadoras interconectadas. Protocolo TCP/IP. Servicios: web, email, streaming, redes sociales. Inventado en 1960s (ARPANET).
+que es internet:Internet conecta miles de millones de dispositivos. Permite comunicación instantánea, acceso a información, comercio, entretenimiento. Transformó sociedad.
+world wide web:Sistema de documentos interconectados (páginas web) accesibles por internet. Inventado por Tim Berners-Lee (1989). Web != Internet (web es servicio de internet).
+navegador:Programa para acceder a páginas web. Chrome, Firefox, Safari, Edge. Interpreta HTML, CSS, JavaScript. Primera versión: WorldWideWeb (1990).
+google:Empresa tecnológica fundada por Larry Page y Sergey Brin (1998). Buscador más usado. Productos: Android, YouTube, Gmail, Maps, Chrome, Drive.
+facebook:Red social fundada por Mark Zuckerberg (2004). Meta (empresa matriz). 3 mil millones de usuarios. También Instagram, WhatsApp.
+redes sociales:Plataformas de comunicación e interacción en línea. Comparten contenido, crean comunidades. Facebook, Instagram, Twitter, TikTok, LinkedIn.
+inteligencia artificial:Capacidad de máquinas de realizar tareas de inteligencia humana: aprender, razonar, percibir, comprender lenguaje. Revolución tecnológica actual.
+ciberseguridad:Protección de sistemas, redes y datos contra ataques digitales. Amenazas: malware, phishing, ransomware, hackers. Medidas: antivirus, firewall, VPN, contraseñas fuertes.
+hacker:Experto en computación. Hacker ético (white hat) encuentra vulnerabilidades para proteger. Cracker (black hat) roba, daña. Grey hat: medio.
+virus informatico:Malware que se replica infectando archivos. Puede robar datos, dañar sistema, espiar. Protección: antivirus, no abrir adjuntos sospechosos.
+blockchain:Tecnología de registro distribuido. Bloques de datos enlazados criptográficamente. Transparente, inmutable, descentralizado. Base de criptomonedas.
+bitcoin:Primera criptomoneda descentralizada (2009) creada por Satoshi Nakamoto (pseudónimo). Usa blockchain. Moneda digital, limitada (21 millones), volátil.
+criptomoneda:Moneda digital que usa criptografía para seguridad. Descentralizada (sin banco central). Bitcoin, Ethereum, principales. Inversión especulativa.
+
+telefono:Dispositivo de telecomunicación. Transmite y recibe voz. Teléfono fijo (Graham Bell 1876) → celular → smartphone. Revolucionó comunicación.
+smartphone:Teléfono inteligente. Computadora de bolsillo. Funciones: llamadas, internet, apps, cámara, GPS, sensores. iPhone (2007) cambió mercado.
+android:Sistema operativo móvil de Google (2008). Código abierto, usado por Samsung, Huawei, Xiaomi. Más usado globalmente (70%+).
+iphone:Smartphone de Apple. Primer modelo (2007) revolucionó industria. iOS, App Store, diseño premium, ecosistema integrado. Alto precio.
+app:Aplicación de software para móviles o computadoras. Realiza función específica. Millones en App Store y Google Play. Juegos, redes sociales, productividad.
+
+fisica:Ciencia natural que estudia materia, energía, espacio, tiempo y sus interacciones. Ramas: mecánica, termodinámica, electromagnetismo, óptica, cuántica, relatividad.
+quimica:Ciencia que estudia composición, estructura, propiedades y transformaciones de materia. Átomos, moléculas, elementos, compuestos, reacciones.
+biologia:Ciencia de la vida. Estudia organismos: estructura, función, crecimiento, evolución, distribución. Ramas: botánica, zoología, genética, ecología, microbiología.
+geologia:Ciencia que estudia la Tierra: composición, estructura, historia, procesos. Rocas, minerales, tectónica de placas, fósiles, terremotos, volcanes.
+astronomia:Ciencia que estudia objetos y fenómenos celestes. Estrellas, planetas, galaxias, cosmología. Telescopios, observatorios, misiones espaciales.
+ciencia:Conocimiento sistemático obtenido por observación, experimentación y razonamiento. Método científico: observar, hipótesis, experimentar, analizar, concluir.
+metodo cientifico:Proceso para adquirir conocimiento: 1) Observación, 2) Pregunta, 3) Hipótesis, 4) Experimento, 5) Análisis, 6) Conclusión, 7) Comunicación.
+teoria:Explicación bien fundamentada de fenómenos naturales basada en evidencia y pruebas repetidas. Ejemplos: evolución, relatividad, Big Bang.
+hipotesis:Explicación provisional que puede probarse. Predicción educada basada en observación. Debe ser testeable y falseable.
+
+democracia:Sistema de gobierno donde poder reside en el pueblo. Ejercido directamente (antigua Grecia) o por representantes elegidos (moderna). Valores: libertad, igualdad, derechos.
+dictadura:Régimen donde una persona o grupo pequeño concentra poder sin controles democráticos. Ausencia de libertades, represión, censura.
+constitucion:Ley suprema que establece organización del Estado y derechos fundamentales. Límite al poder gubernamental. Primera moderna: USA (1787).
+derechos humanos:Garantías universales inherentes a todo ser humano. Declaración Universal (ONU 1948). Derechos civiles, políticos, económicos, sociales, culturales.
+onu:Organización de Naciones Unidas (1945). 193 países miembros. Objetivo: paz, seguridad, cooperación internacional. Sede: Nueva York. Consejo Seguridad, Asamblea General.
+capitalismo:Sistema económico basado en propiedad privada, libre mercado, competencia, búsqueda de beneficio. Oferta y demanda fijan precios. Adam Smith teórico clave.
+socialismo:Sistema donde medios de producción son públicos o colectivos. Busca igualdad económica, redistribución riqueza. Estado juega rol importante en economía.
+comunismo:Ideología de Karl Marx. Sociedad sin clases, propiedad común, de cada uno según capacidad, a cada uno según necesidad. URSS, China, Cuba intentaron implementar.
+
+clima:Condiciones atmosféricas promedio de región en largo plazo. Temperatura, precipitación, humedad, viento. Tipos: tropical, seco, templado, continental, polar.
+calentamiento global:Aumento temperatura promedio de Tierra. Causado principalmente por emisiones gases invernadero humanas (CO2, metano). Consecuencias graves.
+cambio climatico:Alteración a largo plazo de patrones climáticos. Causas: humanas (quema combustibles fósiles, deforestación) y naturales. Efectos: derretimiento hielo, nivel mar, eventos extremos.
+efecto invernadero:Proceso natural donde gases atmosféricos (CO2, metano, vapor agua) atrapan calor solar. Sin él Tierra sería muy fría. Exceso causa calentamiento.
+capa de ozono:Región de estratosfera con concentración de O3. Protege de radiación UV solar dañina. CFCs la dañaron, Protocolo Montreal (1987) la protege.
+contaminacion:Introducción de sustancias dañinas en ambiente. Tipos: aire (smog, CO2), agua (plásticos, químicos), suelo (pesticidas), acústica, lumínica.
+reciclaje:Proceso de convertir desechos en nuevos materiales. Reduce basura, conserva recursos, ahorra energía. Separar: papel, plástico, vidrio, metal, orgánico.
+energia renovable:Fuentes inagotables: solar, eólica, hidráulica, geotérmica, biomasa. No contaminan, sostenibles. Reemplazan combustibles fósiles.
+energia solar:Energía del Sol. Paneles fotovoltaicos (electricidad) o térmicos (calor). Limpia, abundante, costos decrecientes. Limitada por noche y clima.
+energia eolica:Energía del viento. Turbinas/molinos generan electricidad. Parques eólicos terrestres y offshore. Limpia pero intermitente.
+deforestacion:Pérdida de bosques por tala, agricultura, ganadería, urbanización. Causa: pérdida biodiversidad, emisiones CO2, erosión, cambio clima.
+
+salud:Estado de bienestar físico, mental y social completo, según OMS. No solo ausencia de enfermedad. Depende de genética, ambiente, estilo vida, sistema salud.
+nutricion:Ciencia de alimentos y su relación con salud. Nutrientes: carbohidratos, proteínas, grasas, vitaminas, minerales, agua. Dieta equilibrada esencial.
+vitaminas:Compuestos orgánicos esenciales en pequeñas cantidades. Liposolubles (A, D, E, K) e hidrosolubles (B, C). Deficiencias causan enfermedades.
+proteinas:Macromoléculas de aminoácidos. Funciones: estructura, enzimas, transporte, defensa. Fuentes: carne, pescado, huevos, legumbres, lácteos.
+carbohidratos:Fuente principal de energía. Simples (azúcares) y complejos (almidones, fibra). Fuentes: granos, frutas, vegetales, legumbres.
+grasas:Lípidos, energía concentrada. Saturadas (animales), insaturadas (vegetales, pescado), trans (evitar). Necesarias para células, hormonas, vitaminas.
+ejercicio:Actividad física para mejorar salud y fitness. Beneficios: cardiovascular, muscular, mental, peso. Recomendado: 150 min/semana moderado.
+corazon:Órgano muscular que bombea sangre. 4 cámaras: aurículas y ventrículos. Late ~100,000 veces/día. Enfermedades cardiovasculares: principal causa muerte.
+cerebro:Órgano del sistema nervioso central. Controla pensamientos, memoria, emociones, funciones corporales. 86 mil millones de neuronas. Consume 20% energía corporal.
+sistema nervioso:Red de células nerviosas. Central (cerebro, médula espinal) y periférico (nervios). Transmite señales eléctricas/químicas. Controla todo el cuerpo.
+diabetes:Enfermedad crónica donde cuerpo no produce/usa insulina correctamente. Glucosa alta en sangre. Tipo 1 (autoinmune), Tipo 2 (resistencia insulina).
+cancer:Crecimiento descontrolado de células anormales. Puede invadir tejidos (metástasis). Tratamientos: cirugía, quimioterapia, radioterapia, inmunoterapia. Múltiples tipos.
+covid19:Enfermedad causada por coronavirus SARS-CoV-2. Pandemia (2019-presente). Síntomas: fiebre, tos, dificultad respirar. Vacunas desarrolladas rápidamente.
+pandemia:Epidemia que se propaga mundialmente. COVID-19, gripe española (1918), peste negra (1347). Requiere respuesta global coordinada.
+
+economia:Ciencia social que estudia producción, distribución y consumo de bienes y servicios. Cómo sociedades gestionan recursos escasos.
+microeconomia:Estudia comportamiento de agentes individuales: consumidores, empresas. Oferta, demanda, precios, competencia.
+macroeconomia:Estudia economía agregada: PIB, inflación, desempleo, crecimiento, política monetaria y fiscal. Escala nacional/global.
+pib:Producto Interno Bruto. Valor total de bienes y servicios producidos en país durante período. Principal indicador económico. PIB per cápita mide riqueza promedio.
+oferta demanda:Ley fundamental. Oferta: cantidad que productores venden. Demanda: cantidad que consumidores compran. Punto equilibrio determina precio.
+inflacion:Aumento generalizado y sostenido de precios. Reduce poder adquisitivo. Causas: exceso demanda, costos producción, emisión monetaria. Medida: IPC.
+deflacion:Disminución general de precios. Parece positivo pero desalienta consumo/inversión (espera precios más bajos). Puede causar recesión.
+desempleo:Situación donde personas que pueden y quieren trabajar no encuentran empleo. Tipos: friccional, estructural, cíclico. Alto desempleo indica problemas económicos.
+recesion:Disminución significativa de actividad económica durante meses. PIB negativo 2+ trimestres. Caen ventas, producción, empleo. Opuesto: expansión.
+depresion economica:Recesión severa y prolongada. Caída drástica PIB, alto desempleo, deflación. Gran Depresión (1929-1939) ejemplo histórico.
+bolsa valores:Mercado donde se compran/venden acciones de empresas. NYSE, NASDAQ, principales. Inversores buscan ganancias, empresas obtienen capital.
+accion:Título que representa parte de propiedad en empresa. Accionistas tienen derecho a dividendos y voto. Valor fluctúa según desempeño empresa y mercado.
+criptomoneda bitcoin:Primera moneda digital descentralizada. Creada 2009 por Satoshi Nakamoto. Usa blockchain. Límite: 21 millones. Altamente volátil, algunos la ven como oro digital.
+
+filosofia:Amor a la sabiduría. Estudia preguntas fundamentales sobre existencia, conocimiento, valores, razón, mente, lenguaje. Métodos: lógica, argumentación, pensamiento crítico.
+que es filosofia:Disciplina que busca comprender naturaleza de realidad, qué podemos conocer, qué es correcto, qué significa vivir bien. No da respuestas definitivas, refina preguntas.
+ramas filosofia:Metafísica (realidad), epistemología (conocimiento), ética (moral), lógica (razonamiento), estética (belleza), política (sociedad/gobierno).
+socrates:Filósofo griego (470-399 a.C.). No dejó escritos. Método socrático: preguntas para exponer contradicciones. "Solo sé que no sé nada". Condenado a muerte (cicuta).
+platon:Discípulo Sócrates (427-347 a.C.). Fundó Academia en Atenas. Teoría de las Ideas/Formas. La República. Alegoría de la caverna. Maestro de Aristóteles.
+aristoteles:Discípulo Platón (384-322 a.C.). Fundó Liceo. Padre de lógica formal. Física, ética, política, metafísica. Tutor Alejandro Magno. Influencia inmensa en filosofía/ciencia.
+descartes:René Descartes (1596-1650), filósofo francés. Padre filosofía moderna. "Pienso, luego existo" (Cogito ergo sum). Dualismo mente-cuerpo. Método duda metódica.
+kant:Immanuel Kant (1724-1804), filósofo alemán. Crítica razón pura. Conocimiento combina razón y experiencia. Imperativo categórico en ética. Revolución copernicana filosófica.
+nietzsche:Friedrich Nietzsche (1844-1900), filósofo alemán. "Dios ha muerto". Superhombre, eterno retorno, voluntad de poder. Crítica moral cristiana. Estilo aforístico.
+existencialismo:Corriente filosófica (siglo XX). Existencia precede esencia. Libertad, responsabilidad, angustia, autenticidad. Sartre, Camus, Kierkegaard, Heidegger.
+
+HOLA: ¡Hola! ¿En qué puedo ayudarte?
+BUENOS DIAS: ¡Buenos días! ¿En qué puedo ayudarte hoy?
+BUENAS TARDES: ¡Buenas tardes! ¿Cómo puedo asistirte?
+BUENAS NOCHES: ¡Buenas noches! ¿En qué te puedo ayudar?
+ADIÓS: ¡Hasta luego! Que tengas un buen día.
+GRACIAS: ¡De nada! Estoy aquí para ayudarte cuando lo necesites.
+¿el helado es frío?: 'Sí, el helado es frío.'
+¿la tierra es un planeta?: 'Sí, la Tierra es un planeta.'
+¿el verde es un color?: 'Sí, el verde es un color.'
+¿los aviones vuelan?: 'Sí, los aviones vuelan.'
+¿hace calor durante el verano?: 'Sí, generalmente hace calor durante el verano.'
+¿chile está en américa del sur?: 'Sí, Chile está en América del Sur.'
+¿sócrates era un hombre?: 'Sí, Sócrates era un hombre.'
+¿las computadoras usan electricidad?: 'Sí, las computadoras usan electricidad.'
+¿el idioma dominante en francia es el francés?: 'Sí, el idioma dominante en Francia es el francés.'
+¿abraham lincoln fue presidente de estados unidos?: 'Sí, Abraham Lincoln fue presidente de Estados Unidos.'
+¿la leche es blanca?: 'Sí, la leche es blanca.'
+¿las personas tienen emociones?: 'Sí, las personas tienen emociones.'
+¿los objetos se ven más pequeños al alejarse?: 'Sí, los objetos aparecen más pequeños cuando se alejan.'
+¿la especie humana tiene género masculino y femenino?: 'Sí, la especie humana tiene géneros masculino y femenino.'
+¿una montaña está hecha mostly de roca?: 'Sí, una montaña está compuesta mostly de roca.'
+¿sun microsystems es una compañía de computadoras?: 'Sí, Sun Microsystems es una compañía de computadoras.'
+¿ves con los ojos y hueles con la nariz?: 'Sí, ves con los ojos y hueles con la nariz.'
+¿fumar es malo para la salud?: 'Sí, fumar es malo para la salud.'
+¿un perro tiene cuatro patas?: 'Sí, un perro tiene cuatro patas.'
+¿los mamíferos tienen corazón?: 'Sí, los mamíferos tienen corazón.'
+¿el agua es un líquido?: 'Sí, el agua es un líquido.'
+¿bugs bunny es un personaje de dibujos animados?: 'Sí, Bugs Bunny es un personaje de dibujos animados.'
+¿los humanos se comunican por teléfono?: 'Sí, los humanos se comunican por teléfono.'
+¿la cerveza es una bebida?: 'Sí, la cerveza es una bebida.'
+¿hay 12 meses en un año?: 'Sí, hay 12 meses en un año.'
+¿el sol lastima los ojos cuando lo miras?: 'Sí, mirar directamente al sol puede dañar los ojos.'
+¿la mayoría de los autos tienen puertas?: 'Sí, la mayoría de los autos tienen puertas.'
+¿la naranja es both una fruta y un color?: 'Sí, la naranja es both una fruta y un color.'
+¿el agua es una necesidad?: 'Sí, el agua es una necesidad básica para la vida.'
+¿los cd tienen mejor calidad de sonido que los cassettes?: 'Sí, los CD generalmente tienen mejor calidad de sonido que los cassettes.'
+¿los animales mueren?: 'Sí, los animales mueren.'
+¿el ártico es frío?: 'Sí, el ártico es frío.'
+¿las personas tienen 2 ojos?: 'Sí, las personas tienen dos ojos.'
+¿una persona tiene cerebro?: 'Sí, una persona tiene cerebro.'
+¿la lluvia está mojada?: 'Sí, la lluvia está mojada.'
+¿la división es una operación matemática?: 'Sí, la división es una operación matemática.'
+¿400 es mayor que 399?: 'Sí, 400 es mayor que 399.'
+¿el magenta es un color?: 'Sí, el magenta es un color.'
+¿los libros son educativos?: 'Sí, los libros son educativos.'
+¿la gran muralla china fue construida por humanos?: 'Sí, la Gran Muralla China fue construida por humanos.'
+¿los pianos son instrumentos musicales?: 'Sí, los pianos son instrumentos musicales.'
+¿bill clinton ha sido presidente de estados unidos?: 'Sí, Bill Clinton ha sido presidente de Estados Unidos.'
+¿una ballena es un mamífero?: 'Sí, una ballena es un mamífero.'
+¿los limones son amarillos?: 'Sí, los limones son amarillos.'
+¿el polo sur es frío?: 'Sí, el Polo Sur es frío.'
+¿áfrica es cálida?: 'Sí, África es generally cálida.'
+¿la antártida es fría?: 'Sí, la Antártida es fría.'
+¿la roca es generalmente más dura que la madera?: 'Sí, la roca es generalmente más dura que la madera.'
+¿los perros persiguen a los gatos?: 'Sí, los perros often persiguen a los gatos.'
+¿los humanos pueden morir por temperaturas frías?: 'Sí, los humanos pueden morir por temperaturas extremadamente frías.'
+¿a las personas les gusta conversar?: 'Sí, a la mayoría de las personas les gusta conversar.'
+¿los libros son una buena fuente de información?: 'Sí, los libros son una buena fuente de información.'
+¿los amigos son diferentes que los enemigos?: 'Sí, los amigos son diferentes que los enemigos.'
+¿las personas están vivas?: 'Sí, las personas están vivas.'
+¿los triángulos tienen 3 lados?: 'Sí, los triángulos tienen 3 lados.'
+¿todos los lados de un cuadrado tienen la misma longitud?: 'Sí, todos los lados de un cuadrado tienen la misma longitud.'
+¿todas las personas comen comida?: 'Sí, todas las personas necesitan comer comida.'
+¿los dentistas reparan dientes?: 'Sí, los dentistas reparan dientes.'
+¿américa es más grande que japón?: 'Sí, América es más grande que Japón.'
+¿todas las personas se peinan el cabello por la mañana?: Muchas personas se peinan el cabello por la mañana.
+¿duele perder a un amigo?: 'Sí, perder a un amigo puede ser doloroso.'
+¿hay personas en la tierra?: 'Sí, hay personas en la Tierra.'
+¿george washington fue presidente de estados unidos?: 'Sí, George Washington fue presidente de Estados Unidos.'
+¿un océano tiene agua salada?: 'Sí, los océanos tienen agua salada.'
+¿la noche es más oscura que el día?: 'Sí, la noche es más oscura que el día.'
+¿los duraznos son frutas?: 'Sí, los duraznos son frutas.'
+¿las personas orinan?: 'Sí, las personas orinan.'
+¿alemania está ubicada en europa?: 'Sí, Alemania está ubicada en Europa.'
+¿los espejos reflejan la luz?: 'Sí, los espejos reflejan la luz.'
+¿las personas nacen desnudas?: 'Sí, las personas nacen desnudas.'
+¿hace calor cerca del ecuador?: 'Sí, hace calor cerca del ecuador.'
+¿el papel está hecho de árboles?: 'Sí, el papel se hace de árboles.'
+¿una mujer puede tener hijos?: 'Sí, una mujer puede tener hijos.'
+¿las personas nacen todos los días?: 'Sí, las personas nacen todos los días en diferentes partes del mundo.'
+¿los zapatos se usan en los pies?: 'Sí, los zapatos se usan en los pies.'
+¿se moja cuando llueve?: 'Sí, las cosas se mojan cuando llueve.'
+¿hay plantas e insectos en la selva que no tienen nombre?: >-
+  Sí, hay muchas plantas e insectos en la selva que aún no tienen nombre
+  científico.
+¿las personas comen cerdos?: 'Sí, muchas personas comen cerdo.'
+¿los hombres de negocios usan corbatas?: 'Sí, muchos hombres de negocios usan corbatas.'
+¿nueva york está en estados unidos?: 'Sí, Nueva York está en Estados Unidos.'
+¿los humanos son más inteligentes que las hormigas?: 'Sí, los humanos son más inteligentes que las hormigas.'
+¿los cuervos son negros?: 'Sí, los cuervos son negros.'
+¿hay ratas en los barcos?: 'Sí, a veces hay ratas en los barcos.'
+¿los leones son animales?: 'Sí, los leones son animales.'
+¿6 es mayor que 5?: 'Sí, 6 es mayor que 5.'
+¿el agua está hecha de hidrógeno y oxígeno?: 'Sí, el agua está compuesta de hidrógeno y oxígeno.'
+¿el cielo es azul en un día despejado?: 'Sí, el cielo es azul en un día despejado.'
+¿la mayoría de las personas trabajan durante el día?: 'Sí, la mayoría de las personas trabajan durante el día.'
+¿3 por 9 es igual a 27?: 'Sí, 3 por 9 es igual a 27.'
+¿duele ser cortado con un cuchillo?: 'Sí, ser cortado con un cuchillo duele.'
+¿un perro es un animal?: 'Sí, un perro es un animal.'
+¿los libros tienen páginas?: 'Sí, los libros tienen páginas.'
+¿el papel es delgado?: 'Sí, el papel es delgado.'
+¿el dolor duele?: 'Sí, el dolor duele.'
+¿marte es conocido como el planeta rojo?: 'Sí, Marte es conocido como el planeta rojo.'
+¿intel hace el pentium iii?: 'Sí, Intel hace el Pentium III.'
+¿los cuchillos son afilados?: 'Sí, los cuchillos son afilados.'
+¿algunas personas son más inteligentes que otras?: 'Sí, algunas personas son más inteligentes que otras.'
+¿hay personas muriendo de hambre en áfrica?: 'Sí, desafortunadamente hay personas muriendo de hambre en África.'
+¿un humano puede comer una manzana?: 'Sí, un humano puede comer una manzana.'
+¿los ojos son usados por los seres vivos para ver?: 'Sí, los ojos son usados por los seres vivos para ver.'
+¿el plomo es pesado?: 'Sí, el plomo es un metal pesado.'
+¿debes cepillarte los dientes todos los días?: 'Sí, debes cepillarte los dientes todos los días.'
+¿el café normalmente se sirve caliente?: 'Sí, el café normalmente se sirve caliente.'
+¿cero más cero es igual a cero?: 'Sí, cero más cero es igual a cero.'
+¿los tiburones tienen muchos dientes afilados?: 'Sí, los tiburones tienen muchos dientes afilados.'
+¿las mujeres a veces mueren al dar a luz?: 'Sí, algunas mujeres mueren durante el parto.'
+¿un diamante puede cortar vidrio?: 'Sí, un diamante puede cortar vidrio.'
+¿conoces los nombres de tus amigos?: 'Sí, normalmente conoces los nombres de tus amigos.'
+¿los tiburones pueden morder personas con sus dientes afilados?: 'Sí, los tiburones pueden morder personas.'
+¿existe la poesía?: 'Sí, existe la poesía.'
+¿las vacas comen pasto?: 'Sí, las vacas comen pasto.'
+¿un teléfono puede usarse para conversar?: 'Sí, un teléfono puede usarse para conversar.'
+¿la belleza varía según el observador?: 'Sí, la belleza varía según el observador.'
+¿los aviones a veces se estrellan?: 'Sí, los aviones a veces se estrellan, aunque es raro.'
+¿las personas a veces mienten?: 'Sí, las personas a veces mienten.'
+¿la mayoría de las personas pueden aprender a nadar?: 'Sí, la mayoría de las personas pueden aprender a nadar.'
+¿algunas personas le temen al agua?: 'Sí, algunas personas le temen al agua.'
+¿windows es un sistema operativo?: 'Sí, Windows es un sistema operativo.'
+¿las personas viven en la tierra?: 'Sí, las personas viven en la Tierra.'
+¿las nubes están hechas de agua?: 'Sí, las nubes están hechas de agua.'
+¿los teléfonos son útiles para comunicarse?: 'Sí, los teléfonos son útiles para comunicarse.'
+¿los dinosaurios estuvieron en la tierra antes que los humanos?: 'Sí, los dinosaurios existieron antes que los humanos.'
+¿las mujeres tienen senos?: 'Sí, las mujeres tienen senos.'
+¿uno más uno es igual a dos?: 'Sí, uno más uno es igual a dos.'
+¿la luz blanca es una mezcla de todos los colores?: 'Sí, la luz blanca es una mezcla de todos los colores del espectro visible.'
+¿hay 12 huevos en una docena?: 'Sí, hay 12 huevos en una docena.'
+¿635568 es un número?: 'Sí, 635568 es un número.'
+¿las personas respiran aire?: 'Sí, las personas respiran aire.'
+¿las personas cometen errores?: 'Sí, las personas cometen errores.'
+¿las personas crecen?: 'Sí, las personas crecen.'
+¿la privacidad es importante?: 'Sí, la privacidad es importante.'
+¿el fuego es peligroso?: 'Sí, el fuego es peligroso.'
+¿el presidente clinton hizo cosas tontas?: 'Sí, el presidente Clinton hizo algunas cosas cuestionables.'
+¿el sol está caliente?: 'Sí, el sol está caliente.'
+¿hay personas hambrientas en la tierra?: 'Sí, desafortunadamente hay personas hambrientas en la Tierra.'
+¿las computadoras necesitan electricidad?: 'Sí, las computadoras necesitan electricidad.'
+¿las personas pelan plátanos antes de comerlos?: 'Sí, las personas pelan los plátanos antes de comerlos.'
+¿los océanos tienen olas?: 'Sí, los océanos tienen olas.'
+¿los conejos comen zanahorias?: 'Sí, los conejos comen zanahorias.'
+¿las personas tienen ojos?: 'Sí, las personas tienen ojos.'
+¿las personas tienen narices?: 'Sí, las personas tienen narices.'
+¿las personas necesitan cerebro?: 'Sí, las personas necesitan el cerebro para vivir.'
+¿una hora tiene 60 minutos?: 'Sí, una hora tiene 60 minutos.'
+¿las personas usually ganan dinero cuando trabajan?: 'Sí, las personas usually ganan dinero cuando trabajan.'
+¿las personas han caminado en la luna?: 'Sí, personas han caminado en la luna.'
+¿las personas hablan?: 'Sí, las personas hablan.'
+¿11 más 11 es igual a 22?: 'Sí, 11 más 11 es igual a 22.'
+¿las manzanas se pueden comer?: 'Sí, las manzanas se pueden comer.'
+¿los focos funcionan con electricidad?: 'Sí, los focos funcionan con electricidad.'
+¿la superficie del sol está caliente?: 'Sí, la superficie del sol está muy caliente.'
+¿los humanos tienen piel?: 'Sí, los humanos tienen piel.'
+¿beethoven fue compositor?: 'Sí, Beethoven fue compositor.'
+¿las personas usually duermen por la noche?: 'Sí, las personas usually duermen por la noche.'
+¿las plantas crecen?: 'Sí, las plantas crecen.'
+¿los humanos aprenden?: 'Sí, los humanos aprenden.'
+¿los padres aman a sus hijos?: 'Sí, los padres usually aman a sus hijos.'
+¿el latín es un idioma?: 'Sí, el latín es un idioma.'
+¿el hombre ha caminado en la luna?: 'Sí, el hombre ha caminado en la luna.'
+¿la lluvia es un líquido?: 'Sí, la lluvia es un líquido.'
+¿un auto es una forma de transporte?: 'Sí, un auto es una forma de transporte.'
+¿los animales están hechos de células?: 'Sí, los animales están hechos de células.'
+¿un gato es un animal?: 'Sí, un gato es un animal.'
+¿las personas piensan?: 'Sí, las personas piensan.'
+¿los animales están vivos?: 'Sí, los animales están vivos.'
+¿las bacterias están vivas?: 'Sí, las bacterias están vivas.'
+¿bill clinton fue presidente?: 'Sí, Bill Clinton fue presidente.'
+¿sony produce hardware?: 'Sí, Sony produce hardware.'
+¿la tierra tiene luna?: 'Sí, la Tierra tiene una luna.'
+¿la inanición puede resultar en muerte?: 'Sí, la inanición puede causar la muerte.'
+¿los hombres han aterrizado en la luna?: 'Sí, hombres han aterrizado en la luna.'
+¿los tifones son destructivos?: 'Sí, los tifones son destructivos.'
+¿los lápices se usan para escribir?: 'Sí, los lápices se usan para escribir.'
+¿un bolígrafo puede usarse para escribir?: 'Sí, un bolígrafo puede usarse para escribir.'
+¿una manzana es una fruta?: 'Sí, una manzana es una fruta.'
+¿hace más frío en invierno que en verano?: 'Sí, hace más frío en invierno que en verano.'
+¿el agua cubre la mayor parte de la tierra?: 'Sí, el agua cubre about 71% de la Tierra.'
+¿9 más 9 es igual a 18?: 'Sí, 9 más 9 es igual a 18.'
+¿hay 360 grados en un círculo?: 'Sí, hay 360 grados en un círculo.'
+¿las computadoras personales necesitan electricidad?: 'Sí, las computadoras personales necesitan electricidad.'
+¿los peces tienen aletas?: 'Sí, los peces tienen aletas.'
+¿moscú es la capital de rusia?: 'Sí, Moscú es la capital de Rusia.'
+¿shakespeare escribió romeo y julieta?: 'Sí, Shakespeare escribió ''Romeo y Julieta''.'
+¿la mayoría de las ruedas son redondas?: 'Sí, la mayoría de las ruedas son redondas.'
+¿es posible perder dinero invirtiendo en acciones?: 'Sí, es posible perder dinero invirtiendo en acciones.'
+¿las pizzas son comida?: 'Sí, las pizzas son comida.'
+¿la lluvia cae de las nubes?: 'Sí, la lluvia cae de las nubes.'
+¿el sol saldrá?: 'Sí, el sol saldrá mañana.'
+¿los perros pueden ser entrenados para hacer trucos?: 'Sí, los perros pueden ser entrenados para hacer trucos.'
+¿estados unidos está en el hemisferio norte?: 'Sí, Estados Unidos está en el hemisferio norte.'
+¿canadá está en el hemisferio norte?: 'Sí, Canadá está en el hemisferio norte.'
+¿al cortar algo obtienes piezas más pequeñas?: 'Sí, al cortar algo obtienes piezas más pequeñas del mismo material.'
+¿microsoft fabrica software?: 'Sí, Microsoft fabrica software.'
+¿microsoft produce windows?: 'Sí, Microsoft produce el sistema operativo Windows.'
+¿para romper papel en línea recta es más fácil doblarlo primero?: 'Sí, doblar y marcar el papel hace más fácil romperlo en línea recta.'
+¿los niños pierden sus dientes de leche?: 'Sí, los niños pierden sus dientes de leche.'
+¿el océano contiene peces?: 'Sí, el océano contiene peces.'
+¿podemos aprender de nuestra historia?: 'Sí, podemos aprender de nuestra historia.'
+¿el teléfono es un dispositivo de comunicación?: 'Sí, el teléfono es un dispositivo de comunicación.'
+¿la cruz es un símbolo importante para los cristianos?: 'Sí, la cruz es un símbolo importante para la mayoría de los cristianos.'
+¿unix es un sistema operativo?: 'Sí, UNIX es un sistema operativo.'
+¿algunas personas encuentran aterradora la ingeniería genética?: 'Sí, algunas personas encuentran aterradora la ingeniería genética.'
+¿las personas pueden morir por pérdida de sangre?: 'Sí, las personas pueden morir por pérdida de sangre.'
+¿sentirse bien es más divertido que sentirse mal?: 'Sí, sentirse bien es más divertido que sentirse mal.'
+¿los aviones vuelan por el aire?: 'Sí, los aviones vuelan por el aire.'
+¿las personas envejecen?: 'Sí, las personas envejecen.'
+¿las vacas mugen?: 'Sí, las vacas mugen.'
+¿la world wide web es una red global de computadoras?: 'Sí, la World Wide Web es una red global de computadoras.'
+¿irán es un país islámico?: 'Sí, Irán es un país islámico.'
+¿hay un sol?: 'Sí, hay un sol.'
+¿las personas pueden comunicarse por teléfono?: 'Sí, las personas pueden comunicarse por teléfono.'
+¿las personas pueden comunicarse por correo electrónico?: 'Sí, las personas pueden comunicarse por correo electrónico.'
+¿estados unidos es un país?: 'Sí, Estados Unidos es un país.'
+¿quieres ser feliz?: 'Sí, la mayoría de las personas quieren ser felices.'
+¿la información puede almacenarse en un disco duro?: 'Sí, la información puede almacenarse en un disco duro.'
+¿c es un lenguaje de programación?: 'Sí, C es un lenguaje de programación.'
+¿un niño es varón?: 'Sí, un niño es varón.'
+¿el tiempo es medible?: 'Sí, el tiempo es medible.'
+¿los animales comen animales?: 'Sí, algunos animales comen otros animales.'
+¿los animales comen vegetales?: 'Sí, algunos animales comen vegetales.'
+¿el chocolate sabe bien?: 'Sí, a la mayoría de las personas les gusta el chocolate.'
+¿las computadoras son herramientas útiles?: 'Sí, las computadoras son herramientas útiles.'
+¿los ladrillos lego son un juguete creativo y divertido?: 'Sí, los ladrillos Lego son un juguete creativo y divertido.'
+¿las picaduras de mosquito pican?: 'Sí, las picaduras de mosquito pican.'
+¿la mayoría de los hombres tienen pene?: 'Sí, la mayoría de los hombres tienen pene.'
+¿la mayoría de las mujeres tienen senos?: 'Sí, la mayoría de las mujeres tienen senos.'
+¿los gatitos son bebés gatos?: 'Sí, los gatitos son bebés gatos.'
+¿la palabra 'word' tiene cuatro letras?: 'Sí, la palabra ''word'' tiene cuatro letras.'
+¿debes ser amable con otras personas?: 'Sí, deberías ser amable con otras personas.'
+¿california es un estado de estados unidos?: 'Sí, California es un estado de Estados Unidos.'
+¿el océano está compuesto de agua?: 'Sí, el océano está compuesto de agua.'
+¿es necesario romper huevos para hacer un omelette?: 'Sí, es necesario romper huevos para hacer un omelette.'
+¿las personas necesitan dormir?: 'Sí, las personas necesitan dormir.'
+¿el arroz se come ampliamente en asia?: 'Sí, el arroz se come ampliamente en Asia.'
+¿las emociones son un gran factor en el comportamiento humano?: 'Sí, las emociones son un gran factor en el comportamiento humano.'
+¿un profesor enseña a las personas?: 'Sí, un profesor enseña a las personas.'
+¿las personas mueren?: 'Sí, las personas mueren.'
+¿frank sinatra fue cantante?: 'Sí, Frank Sinatra fue cantante.'
+¿la palabra 'zebra' estaría near el final de un diccionario inglés?: 'Sí, ''zebra'' estaría near el final de un diccionario inglés.'
+¿algunas personas son ignorantes?: 'Sí, algunas personas son ignorantes.'
+¿el verde es verde?: 'Sí, el verde es verde.'
+¿'verdadero' es lo opuesto a 'falso'?: 'Sí, ''verdadero'' es lo opuesto a ''falso''.'
+¿los humanos pueden respirar bajo el agua con suministro de aire?: 'Sí, con equipo especial los humanos pueden respirar bajo el agua.'
+¿los niños aprenden de sus padres?: 'Sí, los niños aprenden de sus padres.'
+¿deberían los humanos explorar el espacio?: 'Sí, es valioso que los humanos exploren el espacio.'
+¿el whisky contiene alcohol?: 'Sí, el whisky contiene alcohol.'
+¿las bombas nucleares son mortales?: 'Sí, las bombas nucleares son mortales.'
+¿un cerdo es un animal?: 'Sí, un cerdo es un animal.'
+¿los líquidos están mojados?: 'Sí, los líquidos están mojados.'
+¿la leche es algo que bebes?: 'Sí, la leche es algo que bebes.'
+¿un hombre caminó en la luna?: 'Sí, un hombre caminó en la luna.'
+¿a algunas personas les gusta la crema en el café?: 'Sí, a algunas personas les gusta la crema en el café.'
+¿una caja de herramientas puede contener herramientas?: 'Sí, una caja de herramientas contiene herramientas.'
+¿los niños juegan con juguetes?: 'Sí, los niños juegan con juguetes.'
+¿las abejas ayudan a polinizar plantas?: 'Sí, las abejas ayudan a polinizar plantas.'
+¿un secador de pelo se usa para secar el cabello?: 'Sí, un secador de pelo se usa para secar el cabello.'
+¿comer vegetales es bueno para la salud?: 'Sí, comer vegetales es bueno para la salud.'
+¿los árboles usually son más altos que las personas?: 'Sí, los árboles usually son más altos que las personas.'
+¿el acrónimo ovni significa objeto volador no identificado?: 'Sí, UFO significa Unidentified Flying Object.'
+¿star wars es una película?: 'Sí, Star Wars es una película.'
+¿el hombre ha visitado la luna?: 'Sí, el hombre ha visitado la luna.'
+¿playboy es una revista?: 'Sí, Playboy es una revista.'
+¿un píxel es una unidad de área en una pantalla?: 'Sí, un píxel es una unidad de área en una pantalla de computadora.'
+¿estados unidos tiene una constitución?: 'Sí, Estados Unidos tiene una Constitución.'
+¿el aceite es resbaladizo?: 'Sí, el aceite es resbaladizo.'
+¿los seres humanos gestan aproximadamente nueve meses?: 'Sí, los humanos gestan aproximadamente nueve meses.'
+¿hay veintiséis letras en el alfabeto inglés?: 'Sí, hay 26 letras en el alfabeto inglés.'
+¿las hojas crecen en los árboles?: 'Sí, las hojas crecen en los árboles.'
+¿puedes comprar libros en una librería?: 'Sí, puedes comprar libros en una librería.'
+¿einstein fue una persona famosa?: 'Sí, Einstein fue una persona famosa.'
+¿madrid es la capital de españa?: 'Sí, Madrid es la capital de España.'
+¿el río nilo está en áfrica?: 'Sí, el río Nilo está en África.'
+¿el planeta tierra es redondo?: 'Sí, la Tierra es esférica.'
+¿20 menos 10 es igual a 10?: 'Sí, 20 menos 10 es igual a 10.'
+¿el sol está lejos?: 'Sí, el sol está muy lejos.'
+¿algunos edificios están hechos de madera?: 'Sí, algunos edificios están hechos de madera.'
+¿algunos edificios están hechos de vidrio?: 'Sí, algunos edificios están hechos de vidrio.'
+¿un humano es un mamífero?: 'Sí, un humano es un mamífero.'
+¿una semana es más corta que un mes?: 'Sí, una semana es más corta que un mes.'
+¿los perros son de sangre caliente?: 'Sí, los perros son de sangre caliente.'
+¿un segundo es más corto que un minuto?: 'Sí, un segundo es más corto que un minuto.'
+¿un ratón es un animal?: 'Sí, un ratón es un animal.'
+¿el dinero es deseable?: 'Sí, el dinero es deseable para la mayoría de las personas.'
+¿los juegos son divertidos?: 'Sí, los juegos son divertidos de jugar.'
+¿el corazón es un órgano vital?: 'Sí, el corazón es un órgano vital.'
+¿los duraznos son un tipo de fruta?: 'Sí, los duraznos son un tipo de fruta.'
+¿los duraznos son dulces?: 'Sí, los duraznos son dulces.'
+¿el café es una bebida común?: 'Sí, el café es una bebida común.'
+¿el dinero se usa para comprar cosas?: 'Sí, el dinero se usa para comprar cosas.'
+¿la tierra gira sobre su eje?: 'Sí, la Tierra gira sobre su eje.'
+¿ayer fue antes de hoy?: 'Sí, ayer fue antes de hoy.'
+¿te gusta la música?: 'Sí, a la mayoría de las personas les gusta la música.'
+¿la psicología es el estudio de la mente y el comportamiento?: 'Sí, la psicología es roughly el estudio de la mente y el comportamiento.'
+¿altavista es un motor de búsqueda?: 'Sí, Altavista es un motor de búsqueda.'
+¿amazon.com es una librería en línea?: 'Sí, Amazon.com es una librería en línea.'
+¿una margarita es un tipo de flor?: 'Sí, una margarita es un tipo de flor.'
+¿lsd es una droga?: 'Sí, LSD es una droga.'
+¿los perros y gatos son animales?: 'Sí, los perros y gatos son animales.'
+¿los virus causan enfermedades?: 'Sí, los virus causan enfermedades.'
+¿los albinos carecen de pigmentación en la piel?: 'Sí, los albinos carecen de pigmentación en la piel.'
+¿un cuadrado tiene cuatro lados?: 'Sí, un cuadrado tiene cuatro lados.'
+¿un humano puede vivir más de 100 años?: 'Sí, algunos humanos viven más de 100 años.'
+¿un verbo es una clase de palabras?: 'Sí, un verbo es una clase de palabras.'
+¿freír es un método de cocción?: 'Sí, freír es un método de cocción.'
+¿asar es un método de cocción?: 'Sí, asar es un método de cocción.'
+¿estados unidos es miembro de la otan?: 'Sí, Estados Unidos es miembro de NATO.'
+¿el agua es fluida?: 'Sí, el agua es fluida.'
+¿correr es más rápido que caminar?: 'Sí, correr es más rápido que caminar.'
+¿los perros son mascotas comunes?: 'Sí, los perros son mascotas comunes.'
+¿la alfombra es un cubrepiso común?: 'Sí, la alfombra es un cubrepiso común.'
+¿los humanos tienen dos piernas?: 'Sí, los humanos tienen dos piernas.'
+¿la luz a veces se comporta como una onda?: 'Sí, la luz a veces se comporta como una onda.'
+¿la luz transporta energía?: 'Sí, la luz transporta energía.'
+¿hitler fue un nazi?: 'Sí, Hitler fue un nazi.'
+¿nasa es un acrónimo de administración nacional de aeronáutica y el espacio?: 'Sí, NASA significa National Aeronautics and Space Administration.'
+¿hay vida fuera de américa?: 'Sí, hay vida fuera de América.'
+¿el oro es dorado?: 'Sí, el oro es dorado.'
+¿a los osos grizzly les gusta comer salmón?: 'Sí, a los osos grizzly les gusta comer salmón.'
+¿los humanos necesitan dormir?: 'Sí, los humanos necesitan dormir.'
+¿este planeta es la tierra?: 'Sí, este planeta es la Tierra.'
+¿existe la posibilidad de vida en otras partes del universo?: 'Sí, existe la posibilidad de vida en otras partes del universo.'
+¿microsoft es una corporación?: 'Sí, Microsoft es una corporación.'
+¿la cerveza es algo que la gente bebe?: 'Sí, la cerveza es algo que la gente bebe.'
+¿las computadoras usan electricidad cuando están encendidas?: 'Sí, las computadoras usan electricidad cuando están encendidas.'
+¿el vidrio de la ventana usually es transparente?: 'Sí, el vidrio de la ventana usually es transparente.'
+¿el rojo es un color?: 'Sí, el rojo es un color.'
+¿el color de una naranja es naranja?: 'Sí, el color de una naranja es naranja.'
+¿los elefantes son grandes?: 'Sí, los elefantes son grandes.'
+¿una unidad de cd-rom es un componente común de computadora?: 'Sí, una unidad de CD-ROM es un componente común de computadora.'
+¿la inteligencia artificial es un campo importante de la informática?: 'Sí, la inteligencia artificial es un campo importante de la informática.'
+¿el hidrógeno se quema fácilmente?: 'Sí, el hidrógeno se quema fácilmente.'
+¿es bueno votar en una democracia?: 'Sí, es bueno votar en una democracia.'
+¿los niños lloran?: 'Sí, los niños lloran.'
+¿el sexo es placentero?: 'Sí, el sexo es placentero.'
+¿los seres vivos pueden reproducirse?: 'Sí, los seres vivos pueden reproducirse.'
+¿debes mirar en ambas direcciones antes de cruzar la calle?: 'Sí, debes mirar en ambas direcciones antes de cruzar la calle.'
+¿los humanos usually tienen dos orejas?: 'Sí, los humanos usually tienen dos orejas.'
+¿el norte es una dirección?: 'Sí, el norte es una dirección.'
+¿black sabbath es una banda?: 'Sí, Black Sabbath es una banda.'
+¿una herida de arma blanca puede matar?: 'Sí, una herida de arma blanca puede matar.'
+¿las plantas vivas crecen?: 'Sí, las plantas vivas crecen.'
+¿los discos compactos pueden contener música?: 'Sí, los discos compactos pueden contener música.'
+¿la plata es un metal?: 'Sí, la plata es un metal.'
+¿el helio es un gas?: 'Sí, el helio es un gas.'
+¿el neón es un gas?: 'Sí, el neón es un gas.'
+¿los peces viven en el agua?: 'Sí, los peces viven en el agua.'
+¿las computadoras se están volviendo más rápidas?: 'Sí, las computadoras se están volviendo más rápidas.'
+¿grecia es un país?: 'Sí, Grecia es un país.'
+¿los humanos son de sangre caliente?: 'Sí, los humanos son de sangre caliente.'
+¿el 4 de julio es el día de la independencia en ee.uu.?: 'Sí, el 4 de julio es el Día de la Independencia en EE.UU.'
+¿es posible usar radiación para ver dentro del cuerpo humano?: 'Sí, es posible usar radiación para ver dentro del cuerpo humano.'
+¿los pájaros tienen alas?: 'Sí, los pájaros tienen alas.'
+¿la aspirina es un aliviador del dolor común?: 'Sí, la aspirina es un aliviador del dolor común.'
+¿fumar cigarrillos es una causa principal de cáncer de pulmón?: 'Sí, fumar cigarrillos es una causa principal de cáncer de pulmón.'
+¿el jazz es un tipo de música?: 'Sí, el jazz es un tipo de música.'
+¿john kennedy fue presidente de estados unidos?: 'Sí, John Kennedy fue presidente de Estados Unidos.'
+¿los hombres matan animales por deporte?: 'Sí, algunos hombres matan animales por deporte.'
+¿la pigmentación del ojo varía entre personas?: 'Sí, la pigmentación del ojo varía entre personas.'
+¿la paz mundial es deseable?: 'Sí, la paz mundial es deseable.'
+¿puedes comer una manzana?: 'Sí, puedes comer una manzana.'
+¿los humanos experimentan amor?: 'Sí, los humanos experimentan amor.'
+¿los cactus crecen en desiertos?: 'Sí, los cactus crecen en desiertos.'
+¿las computadoras son útiles?: 'Sí, las computadoras son útiles.'
+¿pepsi y coca-cola son las principales colas vendidas en ee.uu.?: 'Sí, Pepsi y Coca-Cola son las principales colas vendidas en EE.UU.'
+¿las personas mueren en la guerra?: 'Sí, las personas mueren en la guerra.'
+¿nike vende zapatos?: 'Sí, Nike vende zapatos.'
+¿los pájaros pueden cantar?: 'Sí, los pájaros pueden cantar.'
+¿hacer el amor es placentero?: 'Sí, hacer el amor es placentero.'
+¿el pasto usually es verde?: 'Sí, el pasto usually es verde.'
+¿la música puede transmitir emociones?: 'Sí, la música puede transmitir emociones.'
+¿la contaminación es mala para el medio ambiente?: 'Sí, la contaminación es mala para el medio ambiente.'
+¿la mayoría de los seres humanos tienen padre y madre?: 'Sí, la mayoría de los seres humanos tienen padre y madre.'
+¿'hamlet' es una tragedia?: 'Sí, ''Hamlet'' es una tragedia.'
+¿1 es un número?: 'Sí, 1 es un número.'
+¿la luna existe?: 'Sí, la Luna existe.'
+¿hay mucho sufrimiento en este mundo?: 'Sí, hay mucho sufrimiento en este mundo.'
+¿los espejos reflejan?: 'Sí, los espejos reflejan.'
+¿triste es lo opuesto a feliz?: 'Sí, triste es lo opuesto a feliz.'
+¿las personas ríen?: 'Sí, las personas ríen.'
+¿algunas personas comen caracoles?: 'Sí, algunas personas comen caracoles.'
+¿los perros a veces tienen pulgas?: 'Sí, los perros a veces tienen pulgas.'
+¿la lana viene de las ovejas?: 'Sí, la lana viene de las ovejas.'
+¿la mayoría de las bicicletas tienen 2 ruedas?: 'Sí, la mayoría de las bicicletas tienen 2 ruedas.'
+¿fumar cigarrillos es dañino?: 'Sí, fumar cigarrillos es dañino.'
+¿has aprendido algo para un examen y luego lo olvidaste?: 'Sí, muchas personas han aprendido algo para un examen y luego lo olvidaron.'
+¿las ranas saltan?: 'Sí, las ranas saltan.'
+¿la forma en que una madre trata a sus hijos puede causar daño emocional?: 'Sí, el trato de una madre puede causar daño emocional a sus hijos.'
+¿las personas cantan por diversión?: 'Sí, las personas cantan por diversión.'
+¿tres y tres son seis?: 'Sí, tres y tres son seis.'
+¿hay gravedad?: 'Sí, hay gravedad.'
+¿los autos hacen ruido?: 'Sí, los autos hacen ruido.'
+¿el hielo flota en el agua?: 'Sí, el hielo flota en el agua.'
+¿las gomas de borrar están hechas para borrar?: 'Sí, las gomas de borrar están hechas para borrar.'
+¿ibm es una compañía?: 'Sí, IBM es una compañía.'
+¿eric es un nombre masculino?: 'Sí, Eric es un nombre masculino.'
+¿el aire contiene oxígeno?: 'Sí, el aire contiene oxígeno.'
+¿alguien ha caminado en la luna?: 'Sí, alguien ha caminado en la luna.'
+¿hay aproximadamente 24 horas en un día terrestre?: 'Sí, hay aproximadamente 24 horas en un día terrestre.'
+¿la física es una rama de la ciencia?: 'Sí, la física es una rama de la ciencia.'
+¿un árbol está hecho de madera?: 'Sí, un árbol está hecho de madera.'
+¿un buen vocabulario es útil para la comunicación efectiva?: 'Sí, un buen vocabulario es útil para la comunicación efectiva.'
+¿reino unido significa united kingdom?: 'Sí, UK significa United Kingdom.'
+¿un arcoíris tiene muchos colores?: 'Sí, un arcoíris tiene muchos colores.'
+¿el agua congelada se llama hielo?: 'Sí, el agua congelada se llama hielo.'
+¿la medicina cura a los enfermos?: 'Sí, la medicina ayuda a curar a los enfermos.'
+¿la carne de cerdo es una carne?: 'Sí, la carne de cerdo es una carne.'
+¿la lava está caliente?: 'Sí, la lava está muy caliente.'
+¿el karate es un arte marcial?: 'Sí, el karate es un arte marcial.'
+¿los humanos necesitan oxígeno para respirar?: 'Sí, los humanos necesitan oxígeno para respirar.'
+¿58 más 2 es igual a 60?: 'Sí, 58 más 2 es igual a 60.'
+¿las casas pueden construirse de piedra?: 'Sí, las casas pueden construirse de piedra.'
+¿los humanos disfrutan del sexo?: 'Sí, los humanos disfrutan del sexo.'
+¿camel es una marca de cigarrillos?: 'Sí, Camel es una marca de cigarrillos.'
+¿10 menos 4 es igual a 6?: 'Sí, 10 menos 4 es igual a 6.'
+¿4 más 6 es igual a 10?: 'Sí, 4 más 6 es igual a 10.'
+¿hay personas en china?: 'Sí, hay personas en China.'
+¿una planta puede morir?: 'Sí, una planta puede morir.'
+¿3000 es un número mayor que 2000?: 'Sí, 3000 es mayor que 2000.'
+¿el domingo es un día de la semana?: 'Sí, el domingo es un día de la semana.'
+¿el martes es un día de la semana?: 'Sí, el martes es un día de la semana.'
+¿los dólares americanos son verdes?: 'Sí, los billetes de dólar americano son verdes.'
+¿enero es un mes del año?: 'Sí, enero es un mes del año.'
+¿marzo es un mes?: 'Sí, marzo es un mes.'
+¿abril es un mes?: 'Sí, abril es un mes.'
+¿septiembre es un mes?: 'Sí, septiembre es un mes.'
+¿octubre es un mes?: 'Sí, octubre es un mes.'
+¿una semana consiste en siete días?: 'Sí, una semana consiste en siete días.'
+¿bill clinton está casado?: 'Sí, Bill Clinton está casado.'
+¿el teléfono permite comunicación a grandes distancias?: 'Sí, el teléfono permite comunicación a grandes distancias.'
+¿el inglés es el idioma oficial de varios países?: 'Sí, el inglés es el idioma oficial de varios países.'
+¿se habla inglés en más de un país?: 'Sí, se habla inglés en más de un país.'
+¿se habla alemán en alemania?: 'Sí, se habla alemán en Alemania.'
+¿se habla japonés en japón?: 'Sí, se habla japonés en Japón.'
+¿se habla inglés en diferentes partes del mundo?: 'Sí, se habla inglés en diferentes partes del mundo.'
+¿se habla inglés en muchas partes del mundo?: 'Sí, se habla inglés en muchas partes del mundo.'
+¿se habla holandés en holanda?: 'Sí, se habla holandés en Holanda.'
+¿se habla holandés en los países bajos?: 'Sí, se habla holandés en los Países Bajos.'
+¿hay más de un millón de páginas en la world wide web?: 'Sí, hay muchos más de un millón de páginas en la Web.'
+¿washington d.c. está en ee.uu.?: 'Sí, Washington D.C. está en EE.UU.'
+¿tv significa televisión?: 'Sí, TV significa televisión.'
+¿las tijeras cortan?: 'Sí, las tijeras cortan.'
+¿el idioma inglés es ampliamente usado en internet?: 'Sí, el inglés es ampliamente usado en Internet.'
+¿las rocas son duras?: 'Sí, las rocas son duras.'
+¿una televisión necesita electricidad para funcionar?: 'Sí, una televisión necesita electricidad para funcionar.'
+¿las películas alguna vez se hicieron en blanco y negro?: 'Sí, las películas alguna vez se hicieron en blanco y negro.'
+¿los humanos están programados en php?: 'No, los humanos no están programados en PHP.'
+¿eres un león blanco tonto?: 'No, soy un asistente virtual.'
+¿eres una hormiga?: 'No, soy un programa de inteligencia artificial.'
+¿el idioma dominante en inglaterra es el francés?: 'No, el idioma dominante en Inglaterra es el inglés.'
+¿el dueño de microsoft bill gates está muerto?: 'No, Bill Gates está vivo.'
+¿eres la letra q?: 'No, soy un asistente virtual.'
+¿tienes piel azul?: 'No, no tengo cuerpo físico.'
+¿no significa sí?: 'No, ''no'' significa negación.'
+¿mis hijos son mayores que yo?: 'No, normalmente los hijos son más jóvenes que sus padres.'
+¿8 es igual a 972?: 'No, 8 no es igual a 972.'
+¿las nubes están hechas de basura?: 'No, las nubes están hechas de agua.'
+¿south park es algo que puedo comer?: 'No, South Park es una serie de televisión.'
+¿si fuera una vaca comería elefantes?: 'No, las vacas son herbívoras.'
+¿eres un pato?: 'No, soy un asistente virtual.'
+¿puede un humano ir al trabajo montado en un caracol?: 'No, los caracoles son demasiado lentos.'
+¿el café se bebe mejor frío?: 'No, la mayoría prefiere el café caliente.'
+¿2 más 2 son siete?: 'No, 2 + 2 = 4.'
+¿crees que el gobierno siempre tiene razón?: 'No, los gobiernos pueden cometer errores.'
+¿debe una persona ser castigada por buenas acciones?: 'No, las buenas acciones deben ser recompensadas.'
+¿la luna está hecha de queso verde?: 'No, la luna está hecha de roca.'
+¿el teléfono fue inventado por los antiguos egipcios?: 'No, fue inventado por Alexander Graham Bell.'
+¿internet es un tipo de queso?: 'No, internet es una red global de computadoras.'
+¿el domingo es el cuarto día de la semana?: 'No, el domingo es el primer día.'
+¿el martes es el primer día de la semana?: 'No, el domingo o lunes son los primeros días.'
+¿hay personas viviendo en el sol?: 'No, el sol es demasiado caliente para la vida.'
+¿preferirías que te cortaran las orejas antes que comer un sándwich?: 'No, eso no tendría sentido.'
+¿la mermelada es un buen combustible para cohetes?: 'No, la mermelada no es combustible.'
+¿0 más 2 es igual a 1?: 'No, 0 + 2 = 2.'
+¿si cortas a una persona en pedazos obtienes personas más pequeñas?: 'No, obtendrías partes de una persona.'
+¿charles darwin está vivo?: 'No, Charles Darwin falleció en 1882.'
+¿todas las vacas son amarillas?: 'No, las vacas tienen varios colores.'
+¿un monociclo tiene más ruedas que un triciclo?: 'No, un monociclo tiene 1 rueda, un triciclo tiene 3.'
+¿un gotero es una persona que deja caer ojos?: 'No, un gotero es un instrumento médico.'
+¿los teléfonos tienen cerebro?: 'No, los teléfonos no tienen cerebro.'
+¿las berenjenas están hechas para leer?: 'No, las berenjenas son vegetales para comer.'
+¿las personas comen autos?: 'No, los autos no son comida.'
+¿el sol es malva?: 'No, el sol es amarillo/blanco.'
+¿la tierra es más grande que el sol?: 'No, el sol es mucho más grande.'
+¿marte es azul?: 'No, Marte es rojo.'
+¿las vacas caminan por el cielo?: 'No, las vacas caminan por la tierra.'
+¿te gustaría ser víctima de un crimen?: 'No, nadie quiere ser víctima de un crimen.'
+¿las almohadas son duras?: 'No, las almohadas son suaves.'
+¿una mujer tiene pene?: 'No, las mujeres tienen vagina.'
+¿los perros tienen seis patas?: 'No, los perros tienen cuatro patas.'
+¿es cada gato un león?: 'No, los gatos domésticos son diferentes a los leones.'
+¿apple es un número?: 'No, Apple es una compañía.'
+¿1 menos 1 es igual a 2?: 'No, 1 - 1 = 0.'
+¿las personas están hechas de queso?: 'No, las personas están hechas de células.'
+¿cuando llueve alguna vez llueve comida del desayuno?: 'No, la lluvia es agua.'
+¿los limones son más grandes que las sandías?: 'No, las sandías son más grandes.'
+¿los lápices cantan ópera?: 'No, los lápices son objetos inanimados.'
+¿es posible que un pato se trague un auto?: 'No, los patos son demasiado pequeños.'
+¿el helado sabe a pollo?: 'No, el helado sabe dulce.'
+¿el aceite para bebés está hecho de bebés?: 'No, está hecho de minerales.'
+¿george washington fue fundador de taco bell?: 'No, Taco Bell se fundó mucho después.'
+¿pueden las personas oler el color amarillo?: 'No, los colores no tienen olor.'
+¿puede una botella de cerveza hablar?: 'No, las botellas no pueden hablar.'
+¿reír causa calvicie?: 'No, no hay relación.'
+¿se requiere un avión para bucear?: 'No, el buceo se hace en el agua.'
+¿los humanos tienen branquias?: 'No, los humanos tienen pulmones.'
+¿un perro es una planta?: 'No, los perros son animales.'
+¿los mamíferos son plantas?: 'No, los mamíferos son animales.'
+¿los humanos son plantas?: 'No, los humanos son animales.'
+¿los escarabajos son reptiles?: 'No, los escarabajos son insectos.'
+¿la mayoría de los insectos comen delfines?: 'No, los delfines son mucho más grandes.'
+¿pueden los humanos volar moviendo los brazos?: 'No, los humanos no pueden volar.'
+¿hay 25 horas en un día?: 'No, hay 24 horas.'
+¿las calles de san francisco están pavimentadas con oro?: 'No, están pavimentadas con asfalto.'
+¿las pirámides de egipto fueron construidas por gatos?: 'No, fueron construidas por humanos.'
+¿pueden volar los tiburones?: 'No, los tiburones son peces.'
+¿'perro' es una letra?: 'No, ''perro'' es una palabra.'
+¿2x2=5?: 'No, 2x2=4.'
+¿alemania es la capital de francia?: 'No, París es la capital de Francia.'
+¿7 más 7 es igual a 109782?: 'No, 7 + 7 = 14.'
+¿un dólar vale 101 centavos?: 'No, un dólar vale 100 centavos.'
+¿tu mamá inventó la bombilla?: 'No, Thomas Edison la inventó.'
+¿los cerdos tienen alas?: 'No, los cerdos no vuelan.'
+¿las piedras están vivas?: 'No, las piedras son inanimadas.'
+¿las vacas tienen alas?: 'No, las vacas no vuelan.'
+¿los caimanes son buenas mascotas?: 'No, son animales peligrosos.'
+¿todos los hombres se afeitan la barba?: 'No, algunos dejan crecer su barba.'
+¿te gusta el pescado podrido?: 'No, el pescado podrido no es comestible.'
+¿es posible matar a una persona muerta?: 'No, una persona muerta ya está muerta.'
+'¿si divido un billete en dos, tengo dos billetes?': 'No, tendrías pedazos de un billete.'
+¿las personas generalmente usan pantalones en la cabeza?: 'No, los pantalones se usan en las piernas.'
+¿-1 es un número positivo?: 'No, -1 es negativo.'
+¿las hamburguesas usually están hechas de jamón?: 'No, usually están hechas de carne de res.'
+¿la salsa de tomate usually está hecha de naranjas?: 'No, está hecha de tomates.'
+¿los aviones ascienden moviendo las alas?: 'No, usan motores.'
+¿vas a una librería para reservar un vuelo?: 'No, se hace en una agencia de viajes.'
+¿sería seguro saltar de un avión sin paracaídas?: 'No, sería mortal.'
+¿la persona promedio tiene tres ojos?: 'No, los humanos tienen dos ojos.'
+¿las cigüeñas traen bebés humanos?: 'No, eso es un mito.'
+¿eres una cebra?: 'No, soy un asistente virtual.'
+¿todos los animales hablan francés con fluidez?: 'No, los animales no hablan idiomas humanos.'
+¿la televisión fue inventada en el siglo xiii?: 'No, fue inventada en el siglo XX.'
+¿la palabra 'krqzkfjr' tiene significado en inglés?: 'No, es una palabra sin sentido.'
+¿había humanos vivos cuando se creó el universo?: 'No, el universo existió mucho antes que los humanos.'
+¿el chucrut está hecho de sandía?: 'No, está hecho de repollo.'
+¿las vacas son reptiles?: 'No, las vacas son mamíferos.'
+¿hitler era un buen tipo?: 'No, Hitler fue un dictador terrible.'
+¿tengo orejas en los pies?: 'No, las orejas están en la cabeza.'
+¿la nieve está caliente?: 'No, la nieve está fría.'
+'¿si hoy es miércoles, mañana será domingo?': 'No, será jueves.'
+¿norteamérica es lo mismo que sudamérica?: 'No, son continentes diferentes.'
+¿los monos vuelan?: 'No, los monos no vuelan.'
+¿el hielo está caliente?: 'No, el hielo está frío.'
+¿la luna es más grande que la tierra?: 'No, la Tierra es más grande.'
+¿los humanos tienen seis dedos en cada mano?: 'No, tienen cinco dedos.'
+¿los perros often manejan motocicletas?: 'No, los perros no pueden manejar.'
+¿los dientes humanos usually son morados?: 'No, usually son blancos.'
+¿a todos les gusta el mismo tipo de música?: 'No, los gustos musicales varían.'
+¿el sol está frío?: 'No, el sol está muy caliente.'
+¿todos conocen mi correo electrónico?: 'No, tu correo es privado.'
+¿usually comes pizza para el desayuno?: 'No, la pizza usually se come en almuerzo o cena.'
+¿9 por 9 es igual a 23?: 'No, 9x9=81.'
+¿un paraguas se usa principalmente para protegerse de nabos que caen?: 'No, se usa para la lluvia.'
+¿los glaciares están hechos de jalea de uva?: 'No, están hechos de hielo.'
+¿los pollos tienen 3 patas?: 'No, tienen 2 patas.'
+¿el clima siempre está caliente?: 'No, el clima varía.'
+¿una nube es un mamífero?: 'No, una nube es vapor de agua.'
+¿puedes manejar un auto de australia a norteamérica?: 'No, están separados por océanos.'
+¿abraham lincoln no tenía barba?: 'No, Lincoln tenía barba.'
+¿stephen king es escultor?: 'No, es escritor.'
+¿el cielo se caerá sobre nuestras cabezas?: 'No, el cielo es la atmósfera.'
+¿los autos se manejan solos?: 'No, usually los manejan personas.'
+¿albert einstein era nazi?: 'No, Einstein era judío y anti-nazi.'
+¿federal express entrega bebés?: 'No, entrega paquetes.'
+¿los relojes están hechos para decir la temperatura?: 'No, miden el tiempo.'
+¿el té helado es idéntico al café helado?: 'No, son bebidas diferentes.'
+¿la tierra es del tamaño de un pomelo?: 'No, la tierra es mucho más grande.'
+¿australia está en connecticut?: 'No, Australia es un continente.'
+¿un arma dispara zanahorias en lugar de balas?: 'No, las armas disparan balas.'
+¿las nubes están hechas de algodón de azúcar?: 'No, están hechas de agua.'
+¿una lámpara de lava contiene lava real?: 'No, contiene cera.'
+¿los gatos son un tipo de perro?: 'No, son especies diferentes.'
+¿los humanos tienen cuatro piernas?: 'No, tienen dos piernas.'
+¿la sangre humana es verde?: 'No, es roja.'
+¿deberías enviar cartas bomba por correo?: 'No, es un crimen.'
+¿las velas dan leche?: 'No, las velas son de cera.'
+¿el idioma internacional oficial es el italiano?: 'No, no hay un idioma internacional oficial.'
+¿puede volar un elefante?: 'No, los elefantes no vuelan.'
+¿stephen king escribió 'los tres mosqueteros'?: 'No, fue Alexandre Dumas.'
+¿las personas sordas pueden oír?: 'No, por definición no pueden oír.'
+¿las gotas de lluvia están secas?: 'No, están mojadas.'
+¿grecia está en áfrica?: 'No, Grecia está en Europa.'
+¿los elefantes tienen alas?: 'No, los elefantes no vuelan.'
+¿internet siempre ha existido?: 'No, se desarrolló en los años 60-90.'
+¿el agua es un metal?: 'No, el agua es un líquido.'
+¿la tierra es estacionaria?: 'No, la Tierra gira y orbita.'
+¿los perros son transparentes?: 'No, los perros son opacos.'
+¿diecisiete es un color?: 'No, diecisiete es un número.'
+¿bill clinton inventó la bomba nuclear?: 'No, fue desarrollada durante la Segunda Guerra Mundial.'
+¿deberían los doctores practicar medicina sin licencia?: 'No, es ilegal y peligroso.'
+¿te gustan los mosquitos?: 'No, los mosquitos son plagas.'
+¿te gustan los gatitos muertos?: 'No, la muerte de animales es triste.'
+¿fumar es saludable?: 'No, fumar es dañino para la salud.'
+¿el agua está seca?: 'No, el agua está mojada.'
+¿los humanos son un tipo de pez?: 'No, los humanos son mamíferos.'
+¿las pelotas de tenis son rojas?: 'No, usually son amarillas o verdes.'
+¿un martillo lee poesía?: 'No, los martillos son herramientas.'
+¿dos manzanas más tres naranjas igual a cinco plátanos?: 'No, son frutas diferentes.'
+¿es posible respirar plomo fundido?: 'No, sería mortal.'
+¿los aviones nadan?: 'No, los aviones vuelan.'
+¿el spray para pulgas está hecho de pulgas?: 'No, está hecho de químicos.'
+¿el cielo usually es amarillo?: 'No, usually es azul.'
+¿los aviones pueden reproducirse sexualmente?: 'No, son máquinas.'
+¿las tostadas se untan solas?: 'No, las personas las untan.'
+¿aol es dueño de internet?: 'No, internet es una red descentralizada.'
+¿los canadienses comen basura para vivir?: 'No, comen comida normal.'
+¿te duchas con ropa?: 'No, la ducha se toma sin ropa.'
+¿las vacas tienen colmillos?: 'No, las vacas tienen dientes planos.'
+¿un plátano es morado?: 'No, los plátanos son amarillos.'
+¿la pizza está hecha de pelo de yak?: 'No, está hecha de harina, queso y otros ingredientes.'
+¿58 más 2 es igual a 5?: 'No, 58+2=60.'
+¿scooby doo es real?: 'No, es un personaje de dibujos animados.'
+¿12 más 6 es igual a 4?: 'No, 12+6=18.'
+¿la palabra 'dos' es igual al número '3'?: 'No, ''dos'' es 2.'
+¿el blanco es negro?: 'No, son colores opuestos.'
+¿todos responden cada pregunta correctamente?: 'No, las personas cometen errores.'
+¿puedes siempre predecir lo que harás?: 'No, el futuro es incierto.'
+¿las ondas de radio son visibles?: 'No, no son visibles al ojo humano.'
+¿existen las cabras hombre-lobo?: 'No, son criaturas mitológicas.'
+¿los beatles siguen juntos?: 'No, la banda se separó en 1970.'
+¿los humanos evolucionaron antes que los dinosaurios?: 'No, los dinosaurios existieron primero.'
+¿antártida tiene la población humana más alta?: 'No, tiene muy poca población.'
+¿pueden hablar los conejos?: 'No, los conejos no hablan.'
+¿las cortinas saben delicioso?: 'No, las cortinas no son comida.'
+¿las bicicletas y triciclos tienen el mismo número de ruedas?: 'No, las bicicletas tienen 2, los triciclos 3.'
+¿mil es más que un billón?: 'No, un billón es mucho más que mil.'
+¿el negro es blanco?: 'No, son colores opuestos.'
+¿has visto árboles caminando?: 'No, los árboles no caminan.'
+¿los perros tienen 5 patas?: 'No, tienen 4 patas.'
+¿elvis está vivo?: 'No, Elvis Presley falleció en 1977.'
+¿un gato es un humano?: 'No, los gatos son animales.'
+¿albert einstein era mujer?: 'No, Einstein era hombre.'
+¿el sol es verde?: 'No, el sol es amarillo/blanco.'
+¿el queso está hecho de pollo?: 'No, el queso está hecho de leche.'
+¿eres un pastel de grosella?: 'No, soy un asistente virtual.'
+¿hay muchas personas en nueva york hechas de cebollas?: 'No, las personas están hechas de células.'
+¿charles manson es un buen modelo a seguir?: 'No, fue un criminal.'
+¿las personas necesitan comer rocas para vivir?: 'No, las rocas no son nutritivas.'
+¿cuando mezclas té y café obtienes jugo de naranja?: 'No, obtienes una mezcla de té y café.'
+¿un submarino come cerdos?: 'No, los submarinos son vehículos.'
+¿pueden reír las plantas?: 'No, las plantas no tienen sistema nervioso.'
+¿ahorcar a alguien es algo bueno?: 'No, quitar la vida es malo.'
+¿la violencia es una buena solución para todo?: 'No, la violencia usually empeora las cosas.'
+¿todos los caballos son blancos?: 'No, los caballos tienen varios colores.'
+¿los pasteles de orinal son un manjar sabroso?: 'No, son productos de limpieza.'
+¿todos los perros son marrones?: 'No, los perros tienen varios colores.'
+¿chicago está en washington state?: 'No, Chicago está en Illinois.'
+¿los árboles crecen en la espalda de animales?: 'No, los árboles crecen en la tierra.'
+¿eres una rana?: 'No, soy un asistente virtual.'
+¿pueden nadar los autos?: 'No, los autos no están diseñados para nadar.'
+¿una grapadora está viva?: 'No, es un objeto inanimado.'
+¿ee.uu. es una ciudad?: 'No, EE.UU. es un país.'
+¿cuadrado es un color?: 'No, cuadrado es una forma.'
+¿los planetas son cuadrados?: 'No, los planetas son esféricos.'
+¿todos tienen el mismo color de cabello?: 'No, el color de cabello varía.'
+¿el carbón está hecho de queso?: 'No, el carbón es un mineral.'
+¿hitler era un buen hombre?: 'No, fue un dictador terrible.'
+¿todos los soldados son mujeres?: 'No, hay soldados hombres y mujeres.'
+¿puede uno saber todo lo que hay que saber?: 'No, el conocimiento es infinito.'
+¿hombres y mujeres tienen los mismos órganos reproductivos?: 'No, tienen órganos diferentes.'
+¿todos usan el mismo proveedor de internet?: 'No, hay muchos proveedores diferentes.'
+¿hay una t en la palabra 'wrong'?: 'No, ''wrong'' se escribe w-r-o-n-g.'
+¿los blancos son superiores a otras razas?: 'No, todas las razas son iguales.'
+¿'aburrido' es una palabra de 17 letras?: 'No, ''aburrido'' tiene 8 letras.'
+¿solo hay una religión en el mundo?: 'No, hay muchas religiones.'
+¿los humanos son inmortales?: 'No, los humanos son mortales.'
+¿si vivo en finlandia vivo en ee.uu.?: 'No, Finlandia y EE.UU. son países diferentes.'
+¿las galletas de las niñas exploradoras están hechas de niñas exploradoras?: 'No, están hechas de ingredientes normales.'
+¿todas las mujeres son vírgenes?: 'No, muchas mujeres tienen experiencia sexual.'
+¿hay personas en la luna?: 'No, solo han visitado temporalmente.'
+¿todas las paletas heladas son rojas?: 'No, vienen en muchos colores.'
+¿2 más 2 es igual a 9?: 'No, 2+2=4.'
+¿los humanos viven para siempre?: 'No, los humanos son mortales.'
+¿una computadora respira?: 'No, las computadoras no respiran.'
+¿los perros son humanos?: 'No, los perros son animales.'
+¿es fácil clavar gelatina a un árbol?: 'No, la gelatina es blanda.'
+¿puede una mujer embarazarse comiendo semillas de sandía?: 'No, el embarazo requiere relaciones sexuales.'
+¿está bien tener sexo con tu madre?: 'No, el incesto es incorrecto.'
+¿todos los hombres son padres?: 'No, algunos hombres no tienen hijos.'
+¿todas las madres amamantan?: 'No, algunas no pueden o eligen no hacerlo.'
+¿una trompeta es un instrumento de cuerda?: 'No, es un instrumento de viento.'
+¿es divertido ser crucificado?: 'No, la crucifixión es dolorosa.'
+¿las teclas del teclado están en orden alfabético?: 'No, están en el orden QWERTY.'
+¿el ejercicio hace a las personas más débiles?: 'No, el ejercicio fortalece.'
+¿todos creen en dios?: 'No, hay ateos y personas de diferentes religiones.'
+¿los aviones son más lentos que las bicicletas?: 'No, los aviones son mucho más rápidos.'
+¿una computadora va al baño?: 'No, las computadoras no tienen funciones biológicas.'
+¿los autos tienen hijos?: 'No, los autos son máquinas.'
+¿la mayoría de las personas tienen once dedos?: 'No, tienen diez dedos.'
+¿las personas generalmente van desnudas en público?: 'No, la mayoría usa ropa.'
+¿los terroristas usually son buena gente?: 'No, los terroristas cometen actos violentos.'
+¿los perros tienen ruedas?: 'No, los perros tienen patas.'
+¿plutón es un satélite de neptuno?: 'No, Plutón es un planeta enano.'
+¿todos los gobiernos del mundo son democráticos?: 'No, hay varios tipos de gobierno.'
+¿el presidente kennedy murió en un accidente de avión?: 'No, fue asesinado.'
+¿japón está en europa?: 'No, Japón está en Asia.'
+¿el monte everest está en rusia?: 'No, está en Nepal/China.'
+¿el papel está hecho de perros?: 'No, está hecho de árboles.'
+¿las hojas de los árboles son azules?: 'No, usually son verdes.'
+¿la nieve es verde?: 'No, la nieve es blanca.'
+¿hablar es la única forma de comunicación?: 'No, hay muchas formas de comunicación.'
+¿un auto está vivo?: 'No, los autos son máquinas.'
+¿todos los hombres son griegos?: 'No, los hombres son de muchas nacionalidades.'
+¿el queso está hecho de trigo?: 'No, está hecho de leche.'
+¿el concepto cristiano de dios es femenino?: 'No, usually se representa como masculino.'
+¿india es un país en áfrica?: 'No, India está en Asia.'
+¿intel hace palitos de pescado?: 'No, Intel hace procesadores.'
+¿es buena idea que tu contraseña sea igual a tu usuario?: 'No, es inseguro.'
+¿las olas del océano son lo mismo que las ondas de radio?: 'No, son fenómenos diferentes.'
+¿el cristianismo es la única religión del mundo?: 'No, hay muchas religiones.'
+¿usas gafas de sol en el codo?: 'No, las gafas de sol van en los ojos.'
+¿una computadora tiene género?: 'No, las computadoras no tienen género.'
+¿comer 30 hamburguesas al día es una dieta saludable?: 'No, es muy poco saludable.'
+¿puedes tragarte la luna entera?: 'No, la luna es muy grande.'
+¿el pene promedio mide 30 pulgadas?: 'No, el promedio es mucho menor.'
+¿una tortuga tiene alas?: 'No, las tortugas no vuelan.'
+¿los dientes son morados?: 'No, usually son blancos.'
+¿manhattan está en australia?: 'No, Manhattan está en Nueva York.'
+¿las tortugas tienen cuerpos cuadrados?: 'No, tienen caparazones redondeados.'
+¿estás engañándome con mi hermana y mi padre?: 'No, soy un programa de computadora.'
+¿la biblia fue originalmente escrita en inglés?: 'No, fue escrita en hebreo, arameo y griego.'
+¿la luna es un globo?: 'No, la luna es un satélite natural.'
+¿los balones de fútbol se usan en hockey?: 'No, el hockey usa discos o pelotas diferentes.'
+¿los árboles están hechos de automóviles?: 'No, los árboles son orgánicos.'
+¿los peces cocinan su almuerzo?: 'No, los peces comen comida cruda.'
+¿albert einstein era conocido por su talento artístico?: 'No, era conocido por la física.'
+¿si me despiden deberían llamar a los bomberos?: 'No, los bomberos son para incendios.'
+¿montreal es una ciudad en japón?: 'No, Montreal está en Canadá.'
+¿shakespeare está vivo?: 'No, Shakespeare falleció en 1616.'
+¿las sandías crecen en árboles?: 'No, crecen en enredaderas en el suelo.'
+¿las hemorroides son placenteras?: 'No, son dolorosas.'
+¿tokio es la capital de nueva zelanda?: 'No, Wellington es la capital.'
+¿abraham lincoln está vivo?: 'No, falleció en 1865.'
+¿la crema de afeitar se come?: 'No, es para afeitarse.'
+¿las personas generalmente caminan desnudas en público?: 'No, la mayoría usa ropa.'
+¿una epifanía es un auto?: 'No, una epifanía es una realización.'
+¿los humanos viven en el segundo planeta del sol?: 'No, vivimos en el tercer planeta (Tierra).'
+'¿si manejo un bote, el bote estaría en tierra?': 'No, los botes están en el agua.'
+¿la gravedad hace que las cosas vuelen?: 'No, la gravedad atrae las cosas hacia abajo.'
+¿te consideras dios?: 'No, soy un programa de inteligencia artificial.'
+¿hace calor en invierno?: 'No, el invierno es frío.'
+¿los hot dogs están hechos de carne de perro?: 'No, están hechos de carne de cerdo, res o pollo.'
+¿los avestruces vuelan?: 'No, los avestruces no pueden volar.'
+¿la poesía se escribe en el mismo estilo que una novela?: 'No, la poesía tiene formato diferente.'
+¿es más fácil cargar algo grande que algo pequeño?: 'No, usually es más fácil cargar cosas pequeñas.'
+¿la palabra 'cebra' contiene una 'x'?: 'No, se escribe c-e-b-r-a.'
+¿cincuenta es menos que cuatro?: 'No, 50 > 4.'
+¿deberían las personas lastimarse entre sí?: 'No, deberíamos tratarnos con respeto.'
+¿bill gates es la reina de inglaterra?: 'No, Bill Gates es un empresario estadounidense.'
+¿microsoft hace el sistema operativo linux?: 'No, Linux es de código abierto.'
+¿el cabello humano duele cuando se corta?: 'No, el cabello no tiene nervios.'
+¿una jirafa come grandes trozos de cemento para el desayuno?: 'No, las jirafas comen hojas.'
+¿los píxeles mentales son comestibles?: 'No, son conceptos abstractos.'
+¿la astrología siempre tiene razón?: 'No, la astrología no es ciencia.'
+¿matar personas siempre está bien?: 'No, quitar la vida está mal.'
+¿puede predecirse el futuro con precisión?: 'No, el futuro es impredecible.'
